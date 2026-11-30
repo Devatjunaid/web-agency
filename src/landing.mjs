@@ -420,17 +420,30 @@ export const LANDING = [
   },
   {
     route: '/affordable-web-design', slug: 'affordable', kind: 'service', crumb: 'Affordable Web Design', parent: ['Services', '/services'], serviceType: 'Affordable web design and development',
-    title: 'Affordable Web Design UK | Websites from £100 | The Fast Designs',
+    title: 'Affordable Web Design UK | Website Design from £100',
     description: 'Looking for affordable Web Design in the UK? We create inexpensive Website Design for UK businesses to get online without stretching their budget. Get a quote today!',
     eyebrow: 'Affordable web design service',
     h1: 'Affordable web design <em>from just £100.</em>',
-    lead: 'An affordable web design service for UK start-ups, sole traders and small businesses. Get a professional, mobile-friendly website that helps customers find you — without stretching your budget.',
+    lead: 'Affordable website design for UK start-ups, sole traders and small businesses. Get a professional, mobile-friendly website that helps customers find you — at a fixed price, without stretching your budget.',
     stats: [['£100', 'starting price'], ['1–2 wks', 'typical launch'], ['£0', 'hidden costs']],
     introTitle: 'Low cost web design in the UK, without cutting corners',
     intro: [
       'If you have been searching for cheap web design in the UK, you will know the options are often a do-it-yourself builder or a template that looks like everyone else’s. We offer something better: low cost web design from a real design and development team, with simple fixed packages starting at just £100.',
       'Our affordable website designing keeps prices down by focusing on what a small business actually needs — clear pages, fast loading, a way for customers to contact you and the SEO basics that help you appear on Google. No bloated extras, no long contracts and no surprise invoices.',
+      'Affordable website design should not mean a website you are embarrassed to share. Every package is designed by a person, built mobile-first and handed over with the page titles, descriptions and sitemap Google needs — so inexpensive web design still gives you a site that works hard for your business.',
     ],
+    compare: {
+      title: 'Affordable website design compared',
+      text: 'How a fixed-price package compares with the other ways UK small businesses get a website. Builder prices are published UK annual-billing rates; freelancer costs use the UK median web designer day rate.',
+      head: ['Option', 'Upfront cost', 'Typical 3-year cost', 'Your time', 'Who does the work'],
+      rows: [
+        ['Website builder (e.g. £16/month plan)', '£0', '£576 + add-ons', '2–3 days', 'You'],
+        ['Freelance web designer (3–5 days)', '£1,089–£1,815', '£1,150–£1,950', 'A few hours', 'A designer'],
+        ['Traditional web design agency', 'Several thousand pounds', 'Usually £3,000+', 'A few hours', 'An agency team'],
+        ['The Fast Designs Standard package', '£250', 'Roughly £300–£400', 'A few hours', 'A senior designer', true],
+      ],
+      note: 'Figures are explained, with sources, in our guide to <a href="/blog/how-much-does-a-website-cost-uk">how much a website costs in the UK</a>.',
+    },
     servicesTitle: 'Affordable web design services for UK businesses',
     services: [
       ['design', 'Professional website design', 'Clean, modern layouts that make your business look credible from the very first visit.'],
@@ -450,7 +463,7 @@ export const LANDING = [
       ['Quick turnaround', 'Most affordable websites go live within one to two weeks.'],
       ['Room to grow', 'Start small and upgrade to more pages, a shop or custom web development later.'],
     ],
-    pricing: { title: 'Cheap web design packages', text: 'Three simple, fixed-price packages. Domain names and hosting can be added at cost if you need them.', pkgs: [
+    pricing: { title: 'Affordable website design packages', text: 'Three simple, fixed-price web design packages — our cheapest starts at £100. Domain names and hosting can be added at cost if you need them.', pkgs: [
       ['Starter', 'A one-page website to get you online fast.', 'From £100', ['1-page responsive website', 'Contact form or click-to-email', 'Mobile-friendly design', 'Basic SEO set-up'], false],
       ['Standard', 'Our most popular small business website.', 'From £250', ['Up to 5 pages', 'Contact form & Google Map', 'On-page SEO for every page', 'Social media links'], true],
       ['Premium', 'More pages and features to grow your business.', 'From £500', ['Up to 10 pages', 'Blog, news or gallery', 'Google Analytics & Search Console', 'Easy editing & training'], false],
@@ -461,6 +474,10 @@ export const LANDING = [
       ['How can your prices be so low?', 'We use a streamlined process and proven layouts, and focus on the features small businesses really need. That lets us offer low cost web design in the UK without lowering the quality of the work.'],
       ['Are there any monthly fees?', 'No monthly fees are required. If you would like us to handle your domain, hosting or ongoing updates, we can add that for a small, clearly priced fee.'],
       ['Will my website be on Google?', 'Yes. Every package includes the SEO basics, and our Premium package also sets up Google Analytics and Search Console so you can track your visitors.'],
+      ['What is included in affordable website design?', 'Every package includes a custom design, mobile-friendly build, contact form or click-to-email, page titles and meta descriptions, and a sitemap for Google. Higher packages add more pages, a Google Map, a blog or gallery, and easy editing.'],
+      ['Is cheap web design worth it?', 'It can be, if a real designer builds it and you own the finished site. Avoid packages that lock you into monthly fees or use the same template for every client. Our guide to choosing a low-cost web design company lists the questions to ask.'],
+      ['How long does affordable website design take?', 'Most Starter and Standard websites go live within one to two weeks of receiving your content. Premium websites usually take two to three weeks.'],
+      ['Do you work with businesses across the UK?', 'Yes. We work remotely with businesses all over the UK, from sole traders to growing companies, so you get affordable web design wherever you are based.'],
     ],
     ctaTitle: 'Get an affordable website for your business', ctaText: 'Choose a package or tell us what you need — get a quick quote within 48 hours.',
   },
@@ -556,6 +573,14 @@ ${d.areas ? `<section class="section--tight">
     <div class="values lp-why" data-stagger=".08">${d.why.map(([h, p]) => `<div class="value"><div class="value__ic">✦</div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('')}</div>
   </div>
 </section>
+
+${d.compare ? `<section class="section--tight">
+  <div class="container">
+    <div class="shead"><div><p class="eyebrow" data-reveal>Compare</p><h2 class="h-lg" data-split>${esc(d.compare.title)}</h2></div><p data-reveal>${esc(d.compare.text)}</p></div>
+    <div class="table-wrap lp-table"><table><thead><tr>${d.compare.head.map((h) => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${d.compare.rows.map(([...c]) => { const us = c[5] === true; return `<tr${us ? ' class="is-us"' : ''}>${c.slice(0, 5).map((x) => `<td>${esc(x)}</td>`).join('')}</tr>`; }).join('')}</tbody></table></div>
+    <p class="muted" style="font-size:15px">${d.compare.note}</p>
+  </div>
+</section>` : ''}
 
 ${d.pricing ? `<section class="section">
   <div class="container">

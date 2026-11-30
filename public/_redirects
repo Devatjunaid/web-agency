@@ -1,0 +1,6 @@
+# Old portfolio case studies that were replaced. Google still lists these URLs,
+# so they are sent permanently to the portfolio instead of returning a 404.
+/work/nimbus-pay  /portfolio  301
+/work/maison-lune /portfolio  301
+/work/voltline    /portfolio  301
+/work/ember-oak   /portfolio  301
