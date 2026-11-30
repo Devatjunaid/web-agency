@@ -67,7 +67,7 @@ export const LANDING = [
     ],
     faqs: [
       ['How much does web design cost in London?', 'Websites start from just £100 for a one-page site, £250 for a small business website and £500 for a larger custom website. Online stores start from £350. Every project gets a fixed, itemised quote before work starts.'],
-      ['Are you a London-based web design agency?', 'We are a UK web design agency that works with London businesses every week. Projects run over video calls, shared design files and live preview links, which keeps our pricing well below typical central-London agency rates.'],
+      ['Are you a London-based web design agency?', 'We are a UK web design agency that works with London businesses. Projects run over video calls, shared design files and live preview links, which keeps our pricing well below typical central-London agency rates.'],
       ['Do you also offer web development in London?', 'Yes. As a full-service web development agency, London clients come to us for custom web applications, integrations, Shopify development and WordPress builds, not just design.'],
       ['How long does a website take?', 'Most marketing websites launch in four to eight weeks. E-commerce stores and custom platforms typically take eight to fourteen weeks.'],
     ],
@@ -162,12 +162,25 @@ export const LANDING = [
     eyebrow: 'Web design Suffolk',
     h1: 'Web design Suffolk <em>businesses can rely on.</em>',
     lead: 'Professional, affordable websites for Suffolk businesses — from Ipswich and Bury St Edmunds to the coast. Designed to look great, load fast and help local customers find you on Google.',
-    stats: [['From £100', 'affordable websites'], ['4–6 wks', 'typical launch time'], ['Free', 'quick quote']],
+    stats: [['From £100', 'affordable websites'], ['1–2 wks', 'typical launch time'], ['Free', 'quick quote']],
     introTitle: 'Websites that help Suffolk customers find you',
     intro: [
       'Whether you run a holiday let in Southwold, a trade business in Ipswich, a shop in Bury St Edmunds or a growing B2B company near Felixstowe, most of your customers will meet you online first. Our web design Suffolk service makes sure that first impression is a good one.',
       'We keep things simple: a clear plan, a fixed price, a beautifully designed website and a CMS you can update yourself. Every site is built for speed and local search, so customers searching nearby can actually find you.',
+      'Suffolk is a county of small towns, villages and a busy coastline, which means people search by place: “electrician Woodbridge”, “cafe Southwold”, “website designers Suffolk”. We plan every website around the towns you actually serve, with clear service pages, location wording that reads naturally and a Google Business Profile that points to the right page.',
     ],
+    towns: {
+      title: 'Website design across Suffolk’s towns',
+      text: 'We work remotely with businesses across the county, so you get the same fixed prices and fast turnaround wherever you are based.',
+      list: [
+        ['Web design Ipswich', 'Suffolk’s county town has the most competition for local searches. We build service-led websites that help Ipswich trades, clinics and professional firms stand out.', '/web-design-ipswich'],
+        ['Web design Bury St Edmunds', 'From independent shops in the town centre to hospitality and leisure businesses, we design websites that show off what makes your business worth the trip.'],
+        ['Web design Felixstowe', 'Logistics, port-related firms and coastal businesses need clear, fast websites that work for customers in the UK and beyond.'],
+        ['Web design Lowestoft', 'Websites for trades, tourism and growing local businesses on the north Suffolk coast, built to be found by customers searching nearby.'],
+        ['Woodbridge & the coast', 'Holiday lets, cafés, galleries and boutiques in Woodbridge, Aldeburgh and Southwold rely on great photos and simple booking or enquiry options.'],
+        ['Sudbury, Stowmarket & Newmarket', 'Affordable websites for market-town businesses that want to reach customers across Suffolk and into Essex and Cambridgeshire.'],
+      ],
+    },
     servicesTitle: 'Our Suffolk web design services',
     services: [
       ['design', 'Small business websites', 'Professional websites that explain what you do, build trust and make it easy to get in touch.'],
@@ -192,9 +205,60 @@ export const LANDING = [
       ['How much does a website cost in Suffolk?', 'Our websites start from £100, small business websites from £250, larger websites from £500 and online shops from £350 — all with fixed, itemised quotes.'],
       ['Can I update the website myself?', 'Yes. We build on easy-to-use content management systems and record a short walkthrough video for your team.'],
       ['Do you help with Google Business Profile?', 'Yes. We set up or optimise your profile and connect it to your new website to improve local visibility.'],
-      ['How long until my website is live?', 'Most Suffolk small business websites launch in four to six weeks.'],
+      ['How long until my website is live?', 'Most Suffolk small business websites launch within one to two weeks of receiving your content. Larger sites and online shops take a little longer.'],
+      ['Do you have an office in Suffolk?', 'We work remotely, which keeps our prices low. Everything runs smoothly by email, video call and live preview links, so you can review your website from anywhere in the county.'],
+      ['Can you help my business rank in specific Suffolk towns?', 'Yes. We write clear service and location wording for the towns you cover, set up page titles and descriptions for each page, and connect your Google Business Profile to the right page.'],
+      ['Who are your website designers in Suffolk?', 'Your website is designed and built by a senior designer from our UK team — the same person you speak to throughout the project.'],
     ],
     ctaTitle: 'Want a new website for your Suffolk business?', ctaText: 'Get a free quote and a clear plan within 48 hours.',
+  },
+
+  {
+    route: '/web-design-ipswich', slug: 'ipswich', kind: 'city', city: 'Ipswich', crumb: 'Web Design Ipswich', parent: ['Locations', '/locations'],
+    title: 'Web Design Ipswich | Affordable Websites from £100',
+    description: 'Affordable web design Ipswich businesses can rely on. Fast, mobile-friendly, SEO-ready websites from £100 with fixed prices. Get a quick quote today.',
+    eyebrow: 'Web design Ipswich',
+    h1: 'Web design Ipswich <em>businesses can afford.</em>',
+    lead: 'Professional, mobile-friendly websites for Ipswich businesses at fixed prices from £100. Built to load fast and help local customers find you on Google.',
+    stats: [['From £100', 'fixed-price websites'], ['1–2 wks', 'typical launch time'], ['Free', 'quick quote']],
+    introTitle: 'A website designer for Ipswich businesses',
+    intro: [
+      'Ipswich is Suffolk’s busiest market for local services, which means more competition on Google. When someone searches for a plumber, accountant, salon or café in Ipswich, the businesses with clear, fast websites and well-structured service pages are the ones that get the call.',
+      'Our web design Ipswich service gives you exactly that: a professional website designed by a real person, with a page for each service, the right local wording and the SEO basics set up from day one. We work remotely, which keeps prices low, and you review everything on a private preview link before launch.',
+      'Whether you need a one-page site to get online this week or a ten-page website to rank for every service you offer, you get a fixed price up front and a website you fully own.',
+    ],
+    servicesTitle: 'Our Ipswich web design services',
+    services: [
+      ['design', 'Small business websites', 'Clean, credible websites for Ipswich trades, clinics, shops and professional services.'],
+      ['pin', 'Local SEO set-up', 'Page titles, descriptions and location wording that help you appear in Ipswich searches.'],
+      ['bolt', 'Fast, mobile-first build', 'Lightweight pages that load quickly on any phone, even on a slow connection.'],
+      ['shop', 'Online shops', 'Sell products online with a simple, affordable e-commerce website.'],
+      ['refresh', 'Website redesigns', 'Bring an older Ipswich business website up to date without losing your rankings.'],
+      ['ux', 'Easy to update', 'Change text and photos yourself, or ask us for quick, low-cost edits.'],
+    ],
+    workTitle: 'Examples of our website design work',
+    workText: 'Concept websites for the kinds of local service businesses we build for.',
+    work: ['flowfix-plumbing', 'ledger-co', 'bloom-hair', 'crumb-and-crust'],
+    areas: { title: 'Covering Ipswich and nearby', text: 'We work with businesses right across Ipswich and the surrounding area.', list: ['Ipswich town centre', 'Ipswich Waterfront', 'Kesgrave', 'Martlesham', 'Rushmere St Andrew', 'Pinewood', 'Whitton', 'Woodbridge', 'Felixstowe', 'Needham Market', 'Hadleigh', 'Stowmarket'] },
+    whyTitle: 'Why Ipswich businesses choose The Fast Designs',
+    why: [
+      ['Fixed, affordable prices', 'Websites from £100, five-page sites from £250 and ten-page sites from £500.'],
+      ['Senior designers only', 'The person you speak to is the person who designs and builds your site.'],
+      ['Built to be found', 'Mobile-first, fast and SEO-ready, so Ipswich customers can find you.'],
+      ['You own everything', 'Your domain, content and website belong to you — no lock-in.'],
+    ],
+    pricing: { title: 'Ipswich website design packages', text: 'Simple fixed prices. Domain names and hosting can be added at cost if you need them.', pkgs: [
+      ['Starter', 'A one-page website to get online fast.', 'From £100', ['1-page responsive website', 'Contact form or click-to-email', 'Mobile-friendly design', 'Basic SEO set-up'], false],
+      ['Standard', 'Our most popular small business website.', 'From £250', ['Up to 5 pages', 'Contact form & Google Map', 'On-page SEO for every page', 'Social media links'], true],
+      ['Premium', 'More pages to rank for every service.', 'From £500', ['Up to 10 pages', 'Blog, news or gallery', 'Google Analytics & Search Console', 'Easy editing & training'], false],
+    ] },
+    faqs: [
+      ['How much does a website cost in Ipswich?', 'Our websites start at £100 for a one-page site, £250 for up to five pages and £500 for up to ten pages, with fixed, itemised prices.'],
+      ['Do you meet clients in Ipswich?', 'We work remotely, which keeps our prices low. Projects run smoothly by email, video call and private preview links.'],
+      ['How long does it take to build a website?', 'Most Ipswich small business websites go live within one to two weeks of receiving your content.'],
+      ['Will my website show up on Google in Ipswich?', 'Every website includes the SEO basics, including page titles, descriptions, a sitemap and local wording. We also advise on connecting your Google Business Profile.'],
+    ],
+    ctaTitle: 'Need a website for your Ipswich business?', ctaText: 'Get a quick, fixed-price quote within 48 hours.',
   },
 
   /* =========================== SERVICES =========================== */
@@ -552,6 +616,13 @@ export function landingPage(d, SITE) {
     <p class="cs-note" data-reveal>These are design concepts for fictional businesses, created by our team to show the kind of websites we build.</p>
   </div>
 </section>
+
+${d.towns ? `<section class="section--tight">
+  <div class="container">
+    <div class="shead"><div><p class="eyebrow" data-reveal>Local web design</p><h2 class="h-lg" data-split>${esc(d.towns.title)}</h2></div><p data-reveal>${esc(d.towns.text)}</p></div>
+    <div class="values lp-why" data-stagger=".06">${d.towns.list.map(([h, t, href]) => `<div class="value"><div class="value__ic">⌖</div><h3>${href ? `<a href="${href}">${esc(h)}</a>` : esc(h)}</h3><p>${esc(t)}</p></div>`).join('')}</div>
+  </div>
+</section>` : ''}
 
 ${d.areas ? `<section class="section--tight">
   <div class="container two-col" style="align-items:start">

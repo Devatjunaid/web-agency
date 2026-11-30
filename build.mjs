@@ -101,6 +101,7 @@ function footer() {
           <li><a href="/web-design-manchester">Web Design Manchester</a></li>
           <li><a href="/web-design-birmingham">Web Design Birmingham</a></li>
           <li><a href="/web-design-suffolk">Web Design Suffolk</a></li>
+          <li><a href="/web-design-ipswich">Web Design Ipswich</a></li>
           <li><a href="/locations">Web Design Near Me</a></li>
         </ul>
       </div>

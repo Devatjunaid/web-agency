@@ -4,7 +4,10 @@
 const A = '/affordable-web-design';
 const link = (text) => `<a href="${A}">${text}</a>`;
 
+import { NEW_POSTS } from './blog-new.mjs';
+
 export const POSTS = [
+  ...NEW_POSTS,
   /* ------------------------------------------------------------------ */
   {
     slug: 'how-much-does-a-website-cost-uk',
