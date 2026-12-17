@@ -10,6 +10,7 @@ import { workCard, portfolioFilters, caseCard, caseStudyPage } from './src/case-
 import { LANDING, landingPage, locationsPage } from './src/landing.mjs';
 import { POSTS } from './src/blog.mjs';
 import { blogIndexPage, blogPostPage } from './src/blog-page.mjs';
+import { generatorPage, CATEGORIES, GROUPS, TEMPLATES } from './src/generator-page.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SRC = path.join(ROOT, 'src');
@@ -92,6 +93,7 @@ function footer() {
           <li><a href="/wordpress-web-design">WordPress Web Design</a></li>
           <li><a href="/website-redesign">Website Redesign</a></li>
           <li><a href="/affordable-web-design">Affordable Web Design</a></li>
+          <li><a href="/affordable-website-design-generator">Website Generator</a></li>
         </ul>
       </div>
       <div>
@@ -188,7 +190,7 @@ ${SITE.googleVerification ? `<meta name="google-site-verification" content="${SI
 <link rel="preload" href="/assets/fonts/syne-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>${CSS}</style>
-${meta.extraHead || ''}
+${(meta.extraHead || '').replaceAll('__BUILD__', BUILD)}
 ${schemas.map((s) => `<script type="application/ld+json">${JSON.stringify(s).replaceAll('"/assets/', `"${SITE.url}/assets/`).replaceAll('"/blog/', `"${SITE.url}/blog/`)}</script>`).join('\n')}
 </head>
 <body class="page-${meta.slug}" data-page="${meta.slug}">
@@ -230,6 +232,7 @@ async function build() {
   CASE_STUDIES.forEach((p, i) => pages.push(caseStudyPage(p, CASE_STUDIES[(i + 1) % CASE_STUDIES.length])));
   LANDING.forEach((d) => pages.push(landingPage(d, SITE)));
   pages.push(locationsPage(SITE));
+  pages.push(generatorPage(SITE));
   pages.push(blogIndexPage());
   POSTS.forEach((p) => pages.push(blogPostPage(p)));
   for (const { meta } of pages) {
@@ -269,9 +272,16 @@ ${routes
   await fs.writeFile(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE.url}/sitemap.xml\n`);
 
   // Inject runtime config for the forms
-  const jsPath = path.join(DIST, 'assets/js/main.js');
-  const js = await fs.readFile(jsPath, 'utf8');
-  await fs.writeFile(jsPath, js.replace('__FORM_ACCESS_KEY__', SITE.formAccessKey).replaceAll('__SITE_EMAIL__', SITE.email));
+  for (const f of ['main.js', 'generator.js']) {
+    const jsPath = path.join(DIST, 'assets/js', f);
+    const js = await fs.readFile(jsPath, 'utf8');
+    await fs.writeFile(jsPath, js.replace('__FORM_ACCESS_KEY__', SITE.formAccessKey).replaceAll('__SITE_EMAIL__', SITE.email));
+  }
+
+  // Website generator data (categories, templates and stock photos)
+  const genImages = JSON.parse(await fs.readFile(path.join(SRC, 'generator-images.json'), 'utf8').catch(() => '{}'));
+  const genData = { groups: GROUPS, templates: TEMPLATES, categories: CATEGORIES, images: genImages };
+  await fs.writeFile(path.join(DIST, 'assets/js/gen-data.js'), `window.GEN=${JSON.stringify(genData)};`);
 
   console.log(`✔ Built ${pages.length} pages + ${Object.keys(art).length} graphics → dist/`);
 }

@@ -1,0 +1,302 @@
+{
+"electrician": [
+"/assets/gen/electrician-1.webp",
+"/assets/gen/electrician-2.webp",
+"/assets/gen/electrician-3.webp",
+"/assets/gen/electrician-4.webp"
+],
+"builder": [
+"/assets/gen/builder-1.webp",
+"/assets/gen/builder-2.webp",
+"/assets/gen/builder-3.webp",
+"/assets/gen/builder-4.webp"
+],
+"roofer": [
+"/assets/gen/roofer-1.webp",
+"/assets/gen/roofer-2.webp",
+"/assets/gen/roofer-3.webp",
+"/assets/gen/roofer-4.webp"
+],
+"painter-decorator": [
+"/assets/gen/painter-decorator-1.webp",
+"/assets/gen/painter-decorator-2.webp",
+"/assets/gen/painter-decorator-3.webp",
+"/assets/gen/painter-decorator-4.webp"
+],
+"carpenter": [
+"/assets/gen/carpenter-1.webp",
+"/assets/gen/carpenter-2.webp",
+"/assets/gen/carpenter-3.webp",
+"/assets/gen/carpenter-4.webp"
+],
+"landscaper": [
+"/assets/gen/landscaper-1.webp",
+"/assets/gen/landscaper-2.webp",
+"/assets/gen/landscaper-3.webp",
+"/assets/gen/landscaper-4.webp"
+],
+"cleaner": [
+"/assets/gen/cleaner-1.webp",
+"/assets/gen/cleaner-2.webp",
+"/assets/gen/cleaner-3.webp",
+"/assets/gen/cleaner-4.webp"
+],
+"locksmith": [
+"/assets/gen/locksmith-1.webp",
+"/assets/gen/locksmith-2.webp",
+"/assets/gen/locksmith-3.webp",
+"/assets/gen/locksmith-4.webp"
+],
+"heating-engineer": [
+"/assets/gen/heating-engineer-1.webp",
+"/assets/gen/heating-engineer-2.webp",
+"/assets/gen/heating-engineer-3.webp",
+"/assets/gen/heating-engineer-4.webp"
+],
+"removals": [
+"/assets/gen/removals-1.webp",
+"/assets/gen/removals-2.webp",
+"/assets/gen/removals-3.webp",
+"/assets/gen/removals-4.webp"
+],
+"handyman": [
+"/assets/gen/handyman-1.webp",
+"/assets/gen/handyman-2.webp",
+"/assets/gen/handyman-3.webp",
+"/assets/gen/handyman-4.webp"
+],
+"window-cleaner": [
+"/assets/gen/window-cleaner-1.webp",
+"/assets/gen/window-cleaner-2.webp",
+"/assets/gen/window-cleaner-3.webp",
+"/assets/gen/window-cleaner-4.webp"
+],
+"pest-control": [
+"/assets/gen/pest-control-1.webp",
+"/assets/gen/pest-control-2.webp",
+"/assets/gen/pest-control-3.webp",
+"/assets/gen/pest-control-4.webp"
+],
+"hair-salon": [
+"/assets/gen/hair-salon-1.webp",
+"/assets/gen/hair-salon-2.webp",
+"/assets/gen/hair-salon-3.webp",
+"/assets/gen/hair-salon-4.webp"
+],
+"barber": [
+"/assets/gen/barber-1.webp",
+"/assets/gen/barber-2.webp",
+"/assets/gen/barber-3.webp",
+"/assets/gen/barber-4.webp"
+],
+"beauty-salon": [
+"/assets/gen/beauty-salon-1.webp",
+"/assets/gen/beauty-salon-2.webp",
+"/assets/gen/beauty-salon-3.webp",
+"/assets/gen/beauty-salon-4.webp"
+],
+"nail-salon": [
+"/assets/gen/nail-salon-1.webp",
+"/assets/gen/nail-salon-2.webp",
+"/assets/gen/nail-salon-3.webp",
+"/assets/gen/nail-salon-4.webp"
+],
+"tattoo-studio": [
+"/assets/gen/tattoo-studio-1.webp",
+"/assets/gen/tattoo-studio-2.webp",
+"/assets/gen/tattoo-studio-3.webp",
+"/assets/gen/tattoo-studio-4.webp"
+],
+"massage-spa": [
+"/assets/gen/massage-spa-1.webp",
+"/assets/gen/massage-spa-2.webp",
+"/assets/gen/massage-spa-3.webp",
+"/assets/gen/massage-spa-4.webp"
+],
+"physiotherapist": [
+"/assets/gen/physiotherapist-1.webp",
+"/assets/gen/physiotherapist-2.webp",
+"/assets/gen/physiotherapist-3.webp",
+"/assets/gen/physiotherapist-4.webp"
+],
+"dentist": [
+"/assets/gen/dentist-1.webp",
+"/assets/gen/dentist-2.webp",
+"/assets/gen/dentist-3.webp",
+"/assets/gen/dentist-4.webp"
+],
+"personal-trainer": [
+"/assets/gen/personal-trainer-1.webp",
+"/assets/gen/personal-trainer-2.webp",
+"/assets/gen/personal-trainer-3.webp",
+"/assets/gen/personal-trainer-4.webp"
+],
+"gym": [
+"/assets/gen/gym-1.webp",
+"/assets/gen/gym-2.webp",
+"/assets/gen/gym-3.webp",
+"/assets/gen/gym-4.webp"
+],
+"yoga-studio": [
+"/assets/gen/yoga-studio-1.webp",
+"/assets/gen/yoga-studio-2.webp",
+"/assets/gen/yoga-studio-3.webp",
+"/assets/gen/yoga-studio-4.webp"
+],
+"restaurant": [
+"/assets/gen/restaurant-1.webp",
+"/assets/gen/restaurant-2.webp",
+"/assets/gen/restaurant-3.webp",
+"/assets/gen/restaurant-4.webp"
+],
+"cafe": [
+"/assets/gen/cafe-1.webp",
+"/assets/gen/cafe-2.webp",
+"/assets/gen/cafe-3.webp",
+"/assets/gen/cafe-4.webp"
+],
+"bakery": [
+"/assets/gen/bakery-1.webp",
+"/assets/gen/bakery-2.webp",
+"/assets/gen/bakery-3.webp",
+"/assets/gen/bakery-4.webp"
+],
+"takeaway": [
+"/assets/gen/takeaway-1.webp",
+"/assets/gen/takeaway-2.webp",
+"/assets/gen/takeaway-3.webp",
+"/assets/gen/takeaway-4.webp"
+],
+"pub": [
+"/assets/gen/pub-1.webp",
+"/assets/gen/pub-2.webp",
+"/assets/gen/pub-3.webp",
+"/assets/gen/pub-4.webp"
+],
+"caterer": [
+"/assets/gen/caterer-1.webp",
+"/assets/gen/caterer-2.webp",
+"/assets/gen/caterer-3.webp",
+"/assets/gen/caterer-4.webp"
+],
+"bed-and-breakfast": [
+"/assets/gen/bed-and-breakfast-1.webp",
+"/assets/gen/bed-and-breakfast-2.webp",
+"/assets/gen/bed-and-breakfast-3.webp",
+"/assets/gen/bed-and-breakfast-4.webp"
+],
+"holiday-let": [
+"/assets/gen/holiday-let-1.webp",
+"/assets/gen/holiday-let-2.webp",
+"/assets/gen/holiday-let-3.webp",
+"/assets/gen/holiday-let-4.webp"
+],
+"florist": [
+"/assets/gen/florist-1.webp",
+"/assets/gen/florist-2.webp",
+"/assets/gen/florist-3.webp",
+"/assets/gen/florist-4.webp"
+],
+"clothing-boutique": [
+"/assets/gen/clothing-boutique-1.webp",
+"/assets/gen/clothing-boutique-2.webp",
+"/assets/gen/clothing-boutique-3.webp",
+"/assets/gen/clothing-boutique-4.webp"
+],
+"jeweller": [
+"/assets/gen/jeweller-1.webp",
+"/assets/gen/jeweller-2.webp",
+"/assets/gen/jeweller-3.webp",
+"/assets/gen/jeweller-4.webp"
+],
+"gift-shop": [
+"/assets/gen/gift-shop-1.webp",
+"/assets/gen/gift-shop-2.webp",
+"/assets/gen/gift-shop-3.webp",
+"/assets/gen/gift-shop-4.webp"
+],
+"farm-shop": [
+"/assets/gen/farm-shop-1.webp",
+"/assets/gen/farm-shop-2.webp",
+"/assets/gen/farm-shop-3.webp",
+"/assets/gen/farm-shop-4.webp"
+],
+"accountant": [
+"/assets/gen/accountant-1.webp",
+"/assets/gen/accountant-2.webp",
+"/assets/gen/accountant-3.webp",
+"/assets/gen/accountant-4.webp"
+],
+"solicitor": [
+"/assets/gen/solicitor-1.webp",
+"/assets/gen/solicitor-2.webp",
+"/assets/gen/solicitor-3.webp",
+"/assets/gen/solicitor-4.webp"
+],
+"estate-agent": [
+"/assets/gen/estate-agent-1.webp",
+"/assets/gen/estate-agent-2.webp",
+"/assets/gen/estate-agent-3.webp",
+"/assets/gen/estate-agent-4.webp"
+],
+"photographer": [
+"/assets/gen/photographer-1.webp",
+"/assets/gen/photographer-2.webp",
+"/assets/gen/photographer-3.webp",
+"/assets/gen/photographer-4.webp"
+],
+"wedding-planner": [
+"/assets/gen/wedding-planner-1.webp",
+"/assets/gen/wedding-planner-2.webp",
+"/assets/gen/wedding-planner-3.webp",
+"/assets/gen/wedding-planner-4.webp"
+],
+"tutor": [
+"/assets/gen/tutor-1.webp",
+"/assets/gen/tutor-2.webp",
+"/assets/gen/tutor-3.webp",
+"/assets/gen/tutor-4.webp"
+],
+"driving-instructor": [
+"/assets/gen/driving-instructor-1.webp",
+"/assets/gen/driving-instructor-2.webp",
+"/assets/gen/driving-instructor-3.webp",
+"/assets/gen/driving-instructor-4.webp"
+],
+"it-support": [
+"/assets/gen/it-support-1.webp",
+"/assets/gen/it-support-2.webp",
+"/assets/gen/it-support-3.webp",
+"/assets/gen/it-support-4.webp"
+],
+"consultant": [
+"/assets/gen/consultant-1.webp",
+"/assets/gen/consultant-2.webp",
+"/assets/gen/consultant-3.webp",
+"/assets/gen/consultant-4.webp"
+],
+"mechanic": [
+"/assets/gen/mechanic-1.webp",
+"/assets/gen/mechanic-2.webp",
+"/assets/gen/mechanic-3.webp",
+"/assets/gen/mechanic-4.webp"
+],
+"car-valeting": [
+"/assets/gen/car-valeting-1.webp",
+"/assets/gen/car-valeting-2.webp",
+"/assets/gen/car-valeting-3.webp",
+"/assets/gen/car-valeting-4.webp"
+],
+"dog-groomer": [
+"/assets/gen/dog-groomer-1.webp",
+"/assets/gen/dog-groomer-2.webp",
+"/assets/gen/dog-groomer-3.webp",
+"/assets/gen/dog-groomer-4.webp"
+],
+"plumber": [
+"/assets/gen/plumber-1.webp",
+"/assets/gen/plumber-2.webp",
+"/assets/gen/plumber-3.webp",
+"/assets/gen/plumber-4.webp"
+]
+}

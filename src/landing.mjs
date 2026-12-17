@@ -645,6 +645,17 @@ ${d.areas ? `<section class="section--tight">
   </div>
 </section>
 
+${d.slug === 'affordable' ? `<section class="section--tight">
+  <div class="container">
+    <div class="cta" data-reveal="scale" style="text-align:left">
+      <p class="eyebrow">New · Free tool</p>
+      <h2 class="h-lg">Try our affordable website design generator</h2>
+      <p>Pick your business type, add your details and preview your new website in under a minute — 50 business types, 5 templates each. Free to try, live from £100.</p>
+      <div class="cta__actions" style="justify-content:flex-start"><a href="/affordable-website-design-generator" class="btn btn--primary btn--lg" data-magnetic><span>Build my free preview</span><i class="btn__arrow" aria-hidden="true">→</i></a></div>
+    </div>
+  </div>
+</section>` : ''}
+
 ${d.compare ? `<section class="section--tight">
   <div class="container">
     <div class="shead"><div><p class="eyebrow" data-reveal>Compare</p><h2 class="h-lg" data-split>${esc(d.compare.title)}</h2></div><p data-reveal>${esc(d.compare.text)}</p></div>

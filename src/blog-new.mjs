@@ -99,6 +99,7 @@ export const NEW_POSTS = [
 <li>Choose <strong>£500</strong> if you want to rank in several towns, publish articles or show a portfolio of work.</li>
 </ul>
 <p>Not sure? Start smaller. A good designer will let you upgrade later without rebuilding from scratch. You can see the full details on our ${link('affordable web design')} page or request a <a href="/get-a-quote">quick quote</a> and we will recommend the right package for your business.</p>
+<p>Want to see what your website could look like first? Try our free <a href="/affordable-website-design-generator">affordable website design generator</a> — pick your business type and preview your site in under a minute.</p>
 
 <h2>Frequently asked questions</h2>
 <h3>Is a £100 website any good?</h3>
