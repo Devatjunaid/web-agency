@@ -504,6 +504,9 @@ ${galleryHtml(m) ? `<div style="height:clamp(40px,6vw,80px)"></div>${galleryHtml
 
   // Init
   const from = load();
+  // Deep link from industry pages: #cat=plumber preselects a business type (keeps any saved details)
+  const deep = location.hash.match(/(?:^#|&)cat=([a-z-]+)/);
+  if (deep && CAT[deep[1]] && from !== 'link' && S.cat !== deep[1]) { S.cat = deep[1]; S.services = []; S.products = []; S.trust = []; }
   if (S.cat && !S.services.length) applyCategory(S.cat);
   paintFields();
   if (from === 'link' || from === 'saved') { const n = $('#gen-note'); n.hidden = false; n.textContent = from === 'link' ? 'We loaded the website design from your saved link.' : 'Welcome back — we restored the website you were working on.'; }

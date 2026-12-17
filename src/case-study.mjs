@@ -61,6 +61,31 @@ const LIGHTHOUSE = {
   'oakwood-estates': [['Performance', 88], ['Accessibility', 98], ['Best practices', 96], ['SEO', 100]],
 };
 
+
+// Sector advice appended to each concept study (unique per page, links to the matching service).
+const CS_EXTRA = {
+  'brightsmile-dental': ['Planning a dental practice website?', [
+    'Patients choose a dentist on trust, so the most important pages on a dental website are the ones that answer their worries: what a treatment involves, what it costs, whether you take NHS or private patients and who they will see. This concept puts those answers within one tap of the homepage and keeps the booking button visible on every screen.',
+    'For a real practice we would also add GDC numbers for each clinician, a clear fee guide, emergency appointment information and genuine reviews from Google. Each treatment gets its own page, so the practice can rank for searches like “dental implants near me” as well as its own name.',
+    'Read more about our <a href="/dental-website-design">dental website design</a> service and how <a href="/seo-for-small-business">dental SEO</a> helps practices attract new patients.',
+  ]],
+  'harbour-lights': ['Planning a restaurant website?', [
+    'Diners make quick decisions on their phones, so this concept leads with food photography, a text-based menu and a “Book a table” button that never leaves the screen. Opening hours, location and parking sit in the footer of every page, because those are the details people check most often.',
+    'For a real restaurant we would connect the booking system you already use, add pages for private dining, events and seasonal menus, and set up Restaurant schema so Google can show your menu, price range and opening hours in search.',
+    'See our <a href="/restaurant-website-design">restaurant website design</a> service, or try a free preview with the <a href="/affordable-website-design-generator#cat=restaurant">restaurant website generator</a>.',
+  ]],
+  'oakwood-estates': ['Planning an estate agent website?', [
+    'Estate agent websites have two audiences: buyers and tenants browsing listings, and homeowners deciding who should sell their home. This concept serves both, with fast property search for buyers and a prominent valuation journey for sellers, backed by local area guides.',
+    'For a real agency we would connect your property feed, build area pages for the neighbourhoods you cover and optimise for searches like “estate agents in [town]” and “free house valuation”. Area guides double as useful content that earns local links.',
+    'Explore our <a href="/bespoke-website-design">bespoke website design</a> service and <a href="/seo-for-small-business">estate agent SEO</a>.',
+  ]],
+  'summit-roofing': ['Planning a roofing website?', [
+    'Most roofing enquiries come from people with an urgent problem, searching on a phone. This concept puts a click-to-call button and quote form at the top of every page, shows before-and-after photos of real jobs and lists each service — repairs, new roofs, flat roofs, guttering — on its own page.',
+    'For a real roofing company we would add accreditations, insurance-backed guarantees, service-area pages and genuine reviews, plus LocalBusiness schema and Google Business Profile advice so the business can compete in the local map pack.',
+    'See our <a href="/trades-website-design">website design for trades</a>, with packages from £100, and our <a href="/local-seo-services">local SEO services</a>.',
+  ]],
+};
+
 export function caseStudyPage(p, next) {
   const c = p.caseStudy;
   const fam = (f) => encodeURIComponent(f);
@@ -177,6 +202,13 @@ export function caseStudyPage(p, next) {
     <p class="cs-note" data-reveal>${esc(c.client.replace(' (concept)', ''))} is a fictional business. This is a design concept created by The Fast Designs to show how we would approach a ${esc(p.industry.toLowerCase())} website — it is not a live client project.</p>
   </div>
 </section>
+
+${CS_EXTRA[p.slug] ? `<section class="section--tight">
+  <div class="container cs-two">
+    <div><p class="eyebrow" data-reveal>For your business</p><h2 class="h-md" data-split>${esc(CS_EXTRA[p.slug][0])}</h2></div>
+    <div data-reveal>${CS_EXTRA[p.slug][1].map((t) => `<p class="cs-text">${t}</p>`).join('')}</div>
+  </div>
+</section>` : ''}
 
 <section class="section--tight">
   <div class="container">

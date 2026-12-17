@@ -33,9 +33,19 @@ export function blogIndexPage() {
     </div>
   </div>
 </section>
-<section class="section--tight" style="padding-top:0;padding-bottom:clamp(80px,10vw,140px)">
+<section class="section--tight" style="padding-top:0">
   <div class="container"><div class="bgrid">${POSTS.map(card).join('')}</div></div>
-</section>`;
+</section>
+<section class="section--tight">
+  <div class="container cs-two">
+    <div><p class="eyebrow" data-reveal>Start here</p><h2 class="h-md" data-split>Which guide do you need?</h2></div>
+    <div data-reveal>
+      <p class="cs-text">Planning a budget? Start with <a href="/blog/how-much-does-a-website-cost-uk">how much a website costs in the UK</a>, then compare <a href="/blog/affordable-website-design-packages-uk">affordable website design packages</a>. Deciding between doing it yourself and hiring help? Read <a href="/blog/website-builder-vs-web-designer">website builder vs web designer</a> and <a href="/blog/cheap-web-design-vs-professional-web-design">cheap vs professional web design</a>.</p>
+      <p class="cs-text">Already have a website that is not bringing in enquiries? <a href="/blog/website-speed-small-business">Why website speed matters</a> and <a href="/blog/website-redesign-cost-uk">website redesign costs</a> explain the usual fixes. When you are ready, see our <a href="/website-design-packages">website design packages</a> from £100 or our <a href="/seo-services">SEO services</a> for small businesses.</p>
+    </div>
+  </div>
+</section>
+<div style="padding-bottom:clamp(60px,8vw,110px)"></div>`;
   return { meta, body };
 }
 

@@ -801,6 +801,13 @@ em { font-style: normal; color: var(--accent); }
 .lp-process small { color: var(--accent); font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
 .lp-process h3 { font-size: 22px; margin: 6px 0 10px; }
 .lp-process p { color: var(--muted); font-size: 15px; margin: 0; }
+.lp-answer { border: 1px solid var(--line-2); border-left: 3px solid var(--accent); border-radius: var(--radius); background: var(--surface); padding: clamp(20px, 3vw, 30px) clamp(20px, 3vw, 34px); }
+.lp-answer .eyebrow { margin: 0 0 8px; }
+.lp-answer p:last-child { margin: 0; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.65; color: #e6e7ee; }
+.lp-list { margin: 6px 0 22px; padding-left: 1.2em; color: #c9cad3; font-size: clamp(16px, 1.3vw, 18px); line-height: 1.7; }
+.lp-list li { margin: 0 0 8px; }
+.lp-list li::marker { color: var(--accent); }
+.cs-text a, .lp-list a, .lp-answer a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .lp-why { grid-template-columns: repeat(4, 1fr); }
 .value h3 { font: 700 21px/1.2 var(--display); margin: 18px 0 10px; }
 .industry-cloud a { color: inherit; }
@@ -868,3 +875,12 @@ em { font-style: normal; color: var(--accent); }
 .post-sources li { margin-bottom: 6px; }
 @media (max-width: 960px) { .bgrid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .bgrid { grid-template-columns: 1fr; } .prose { font-size: 17px; } .bcard { min-height: 0; } }
+.explore { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.explore > div { padding: 26px 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.explore h3 { font: 700 20px/1.2 var(--display); margin: 0 0 6px; }
+.explore p { color: var(--muted); font-size: 15px; margin: 0 0 14px; }
+.explore ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.explore a { color: #e6e7ee; font-size: 15px; text-decoration: none; border-bottom: 1px solid var(--line-2); }
+.explore a:hover { color: var(--accent); border-color: var(--accent); }
+@media (max-width: 1000px) { .explore { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .explore { grid-template-columns: 1fr; } }

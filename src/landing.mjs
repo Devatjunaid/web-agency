@@ -3,6 +3,8 @@
 import { PORTFOLIO } from './portfolio.mjs';
 import { workCard } from './case-study.mjs';
 import { blogRelatedHtml } from './blog-page.mjs';
+import { SEO_PAGES } from './landing-seo.mjs';
+import { DESIGN_PAGES, INDUSTRY_PAGES } from './landing-design.mjs';
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const strip = (s) => String(s).replace(/<[^>]+>/g, '');
@@ -56,6 +58,13 @@ export const LANDING = [
     ],
     workTitle: 'Recent web design and development projects',
     workText: 'A selection of websites, e-commerce stores and platforms our team has designed and built.',
+    answer: 'Web design in London typically costs more than elsewhere in the UK because of agency overheads. The Fast Designs works remotely with London businesses, offering fixed-price websites from £100 and bespoke projects quoted after a free call, with the same quality and local SEO focus as a London agency.',
+    sections: [
+      { eyebrow: 'Website designers in London', title: 'Bespoke and affordable website design for London businesses', html: [
+        'London businesses come to us for two reasons: bespoke website design that holds its own against well-funded competitors, and affordable website design in London that does not carry Zone 1 overheads. We offer both — <a href="/bespoke-website-design">bespoke website design</a> for brands that need to stand out, and fixed <a href="/website-design-packages">website design packages</a> for start-ups and sole traders.',
+        'Every London website we build is responsive, fast on mobile networks and structured for local search, with WordPress website design, Shopify stores and custom builds available. Need visibility as well? See our <a href="/local-seo-services">local SEO services</a>.',
+      ] },
+    ],
     work: ['harbour-lights', 'oakwood-estates', 'hartley-cole', 'bloom-hair'],
     areas: { title: 'Web design near you, anywhere in London', text: 'From the City to the suburbs, we work with businesses across all 32 boroughs. Whether you are in Zone 1 or the outskirts, you get the same senior team, the same fixed price and the same fast turnaround.', list: ['Shoreditch', 'Canary Wharf', 'The City', 'Soho', 'Camden', 'Islington', 'Hackney', 'Kensington', 'Clapham', 'Richmond', 'Croydon', 'Stratford', 'Wimbledon', 'King’s Cross'] },
     whyTitle: 'Why London businesses choose The Fast Designs',
@@ -97,6 +106,13 @@ export const LANDING = [
     ],
     workTitle: 'Websites our team has designed and built',
     workText: 'Projects across hospitality, healthcare, construction and retail.',
+    answer: 'The Fast Designs is a web design company working with Manchester businesses remotely, offering fixed-price small business websites from £100, bespoke website design and ecommerce stores, with local SEO built in for Manchester searches.',
+    sections: [
+      { eyebrow: 'Manchester website design company', title: 'A website designer for Manchester businesses', html: [
+        'Whether you are in the Northern Quarter, Salford Quays or Stockport, our Manchester website design service gives you a senior website designer, fixed pricing and a fast turnaround. We design bespoke websites for ambitious Manchester brands and affordable websites for local trades and independents.',
+        'Selling online? Our <a href="/ecommerce-web-design">ecommerce website design</a> service builds Shopify and WooCommerce stores for Manchester retailers, and our <a href="/local-seo-services">local SEO</a> helps you compete in Greater Manchester searches.',
+      ] },
+    ],
     work: ['ledger-co', 'fox-and-hound', 'precision-autos', 'sparkle-shine'],
     areas: { title: 'Web design near you across Greater Manchester', text: 'We work with businesses right across the city region — from the city centre to the surrounding towns.', list: ['Northern Quarter', 'Spinningfields', 'Ancoats', 'MediaCityUK', 'Salford', 'Didsbury', 'Chorlton', 'Altrincham', 'Stockport', 'Trafford', 'Bolton', 'Oldham'] },
     whyTitle: 'Why Manchester businesses work with us',
@@ -138,6 +154,13 @@ export const LANDING = [
     ],
     workTitle: 'Recent projects from our web design team',
     workText: 'Websites for trades, clinics, hospitality and retail.',
+    answer: 'The Fast Designs offers website design in Birmingham and the West Midlands remotely: fixed-price small business websites from £100, ecommerce website design and bespoke builds, all with on-page and local SEO included.',
+    sections: [
+      { eyebrow: 'Website design in Birmingham', title: 'Website design for Birmingham and the West Midlands', html: [
+        'From the Jewellery Quarter to Solihull, Wolverhampton and Coventry, we design websites for businesses across Birmingham and the West Midlands. Choose an affordable package for a trade or local service, a bespoke design for a growing brand, or an ecommerce website for Birmingham retailers.',
+        'Every website includes the SEO foundations to compete locally, and our <a href="/local-seo-services">local SEO services</a> can take you further in competitive Birmingham searches.',
+      ] },
+    ],
     work: ['swiftmove-removals', 'ashby-building', 'brightsmile-dental', 'crumb-and-crust'],
     areas: { title: 'Web design near you in the West Midlands', text: 'We work with businesses throughout Birmingham and the surrounding towns.', list: ['City Centre', 'Jewellery Quarter', 'Digbeth', 'Brindleyplace', 'Colmore Business District', 'Edgbaston', 'Harborne', 'Moseley', 'Solihull', 'Sutton Coldfield', 'Wolverhampton', 'Coventry'] },
     whyTitle: 'Why Birmingham businesses choose our team',
@@ -192,6 +215,7 @@ export const LANDING = [
     ],
     workTitle: 'Examples of our website design work',
     workText: 'Hospitality, retail and local service websites.',
+    answer: 'The Fast Designs offers website design in Suffolk, including Ipswich, Bury St Edmunds, Felixstowe and Lowestoft, with fixed-price websites from £100 and local SEO built in so Suffolk customers can find you.',
     work: ['willow-barn', 'hillside-farm-shop', 'cove-cottages', 'copper-kettle'],
     areas: { title: 'Web design near you across Suffolk', text: 'We work with businesses in every corner of the county.', list: ['Ipswich', 'Bury St Edmunds', 'Lowestoft', 'Felixstowe', 'Sudbury', 'Woodbridge', 'Newmarket', 'Stowmarket', 'Haverhill', 'Aldeburgh', 'Southwold', 'Framlingham'] },
     whyTitle: 'Why Suffolk businesses choose The Fast Designs',
@@ -238,6 +262,7 @@ export const LANDING = [
     ],
     workTitle: 'Examples of our website design work',
     workText: 'Concept websites for the kinds of local service businesses we build for.',
+    answer: 'The Fast Designs offers website design in Ipswich, Suffolk, with fixed-price packages from £100 (one page), £250 (up to five pages) and £500 (up to ten pages), local SEO built in and most sites live within one to two weeks.',
     work: ['flowfix-plumbing', 'ledger-co', 'bloom-hair', 'crumb-and-crust'],
     areas: { title: 'Covering Ipswich and nearby', text: 'We work with businesses right across Ipswich and the surrounding area.', list: ['Ipswich town centre', 'Ipswich Waterfront', 'Kesgrave', 'Martlesham', 'Rushmere St Andrew', 'Pinewood', 'Whitton', 'Woodbridge', 'Felixstowe', 'Needham Market', 'Hadleigh', 'Stowmarket'] },
     whyTitle: 'Why Ipswich businesses choose The Fast Designs',
@@ -286,6 +311,20 @@ export const LANDING = [
     ],
     workTitle: 'Web development projects',
     workText: 'Platforms, dashboards and high-traffic websites developed by our team.',
+    answer: 'Web development is the technical build of a website or web application: the code, content management system, databases, integrations and hosting that make it work. Website design and development go hand in hand — design decides how it looks and works for users, development makes it fast, secure and reliable.',
+    sections: [
+      { eyebrow: 'Design & development', title: 'Website design and development services in one team', html: [
+        'Splitting website design and website development between two suppliers often leads to compromises: designs that are hard to build, or builds that do not match the design. We do both, so the website design and development process is one continuous conversation — from wireframes to code to launch.',
+        'Our web development services cover marketing websites, ecommerce stores, customer portals, booking systems, calculators and integrations with CRMs, accounting software and APIs. We build with modern, well-supported technology such as Next.js, WordPress, Shopify and Webflow.',
+      ] },
+      { eyebrow: 'Quality', title: 'What every development project includes', list: [
+        'Responsive, accessible front-end code tested across devices and browsers.',
+        'Performance budgets for fast Core Web Vitals.',
+        'Technical SEO: semantic HTML, schema, sitemaps and redirects.',
+        'Security best practice, backups and documented handover.',
+        'Analytics and Search Console set-up at launch.',
+      ] },
+    ],
     work: ['ledger-co', 'oakwood-estates', 'pawfect-grooming', 'clutch-driving'],
     whyTitle: 'Why choose our web development company',
     why: [
@@ -309,8 +348,8 @@ export const LANDING = [
   },
   {
     route: '/ecommerce-web-design', slug: 'ecommerce', kind: 'service', crumb: 'E-commerce Web Design', parent: ['Services', '/services'], serviceType: 'E-commerce web design',
-    title: 'Ecommerce Web Design Agency UK | The Fast Designs',
-    description: 'Ecommerce web design and ecommerce web development that sells. A UK ecommerce web design agency building fast Shopify and WooCommerce stores that convert.',
+    title: 'Ecommerce Website Design UK | Ecommerce Web Design Agency',
+    description: 'Ecommerce website design and development from a UK ecommerce web design agency: fast Shopify and WooCommerce stores built to convert, from £350.',
     eyebrow: 'Ecommerce web design agency',
     h1: 'Ecommerce web design <em>that sells around the clock.</em>',
     lead: 'We are an ecommerce web design agency helping UK brands launch and grow online stores that load fast, look premium and turn browsers into repeat customers.',
@@ -331,6 +370,23 @@ export const LANDING = [
     ],
     workTitle: 'Ecommerce websites we have designed',
     workText: 'Fashion, food, beauty and lifestyle stores.',
+    answer: 'Ecommerce website design is the design and build of an online shop: product and category pages, basket, checkout, payments, delivery options and the admin your team uses to run it. A good ecommerce website loads fast on mobile, makes products easy to find and compare, and keeps checkout to as few steps as possible. Our online stores start from £350 on Shopify or WooCommerce.',
+    sections: [
+      { eyebrow: 'Ecommerce website designers', title: 'An ecommerce website design company that thinks like a retailer', html: [
+        'Our ecommerce website designers start with the numbers that matter to you: conversion rate, average order value and repeat purchases. Every design decision — from how filters work on mobile to where delivery costs appear — is made to remove friction between a shopper and the checkout.',
+        'We offer ecommerce website design and development as one service, so the store we design is exactly the store we build. That includes product data, payment gateways, shipping rules, VAT settings, email marketing and analytics, configured and tested before launch.',
+      ] },
+      { eyebrow: 'Packages', title: 'Ecommerce website design packages and costs', html: [
+        'Our ecommerce website design packages start from £350 for a small Shopify or WooCommerce store with a handful of products. Larger catalogues, custom themes, subscriptions and integrations are quoted at a fixed price after a short call. Looking for cheap ecommerce website design? Our <a href="/affordable-web-design">affordable web design</a> range keeps costs low without template-shop shortcuts.',
+      ], list: [
+        '<strong>Starter store</strong> — up to 20 products, mobile-first theme, payments and delivery set up.',
+        '<strong>Growth store</strong> — custom design, collections, reviews, email marketing and SEO set-up.',
+        '<strong>Custom ecommerce</strong> — bespoke themes, B2B ecommerce website design, integrations and headless builds.',
+      ] },
+      { eyebrow: 'SEO', title: 'Ecommerce websites built to rank', html: [
+        'Every store we build has SEO-friendly category and product templates, Product schema, clean URLs and fast images. For ongoing growth, our <a href="/ecommerce-seo">ecommerce SEO services</a> focus on the category pages that drive revenue.',
+      ] },
+    ],
     work: ['crumb-and-crust', 'hillside-farm-shop', 'petal-stem', 'bloom-hair'],
     whyTitle: 'Why brands choose our ecommerce web design agency',
     why: [
@@ -376,6 +432,21 @@ export const LANDING = [
     ],
     workTitle: 'Shopify stores we have designed and developed',
     workText: 'Fashion, footwear, flowers and furniture brands.',
+    answer: 'Shopify website design is the design and set-up of an online store on Shopify, a hosted ecommerce platform. It covers choosing or building a theme, designing product and collection pages, configuring payments, delivery and taxes, adding apps, and launching on your domain. Shopify suits most small and growing UK retailers because it is secure, reliable and easy to manage.',
+    sections: [
+      { eyebrow: 'Shopify website designers', title: 'Shopify website design services', html: [
+        'Our Shopify website designers build stores that look unique without the performance cost of stacking apps. We customise themes where they fit, build custom sections where they do not, and keep the store fast on mobile — which matters for both conversion and SEO.',
+      ], list: [
+        'New Shopify store design and set-up, including products, collections, payments and delivery.',
+        'Custom Shopify theme development and Online Store 2.0 sections your team can edit.',
+        'Migration to Shopify from WooCommerce, Wix, Squarespace or Magento with URL redirects.',
+        'Speed optimisation and app clean-up for existing Shopify stores.',
+        'Shopify SEO set-up — see our <a href="/ecommerce-seo">Shopify SEO experts</a>.',
+      ] },
+      { eyebrow: 'Shopify vs WooCommerce', title: 'Is Shopify right for your business?', html: [
+        'Shopify is the best fit for most retailers who want a reliable store they can run without managing hosting or updates. WooCommerce suits businesses already on WordPress or needing deep customisation. We build on both, so our advice is honest — see <a href="/ecommerce-web-design">ecommerce web design</a> for the alternatives.',
+      ] },
+    ],
     work: ['crumb-and-crust', 'petal-stem', 'hillside-farm-shop', 'copper-kettle'],
     whyTitle: 'Why brands pick us for Shopify',
     why: [
@@ -421,6 +492,16 @@ export const LANDING = [
     ],
     workTitle: 'WordPress websites by our team',
     workText: 'Professional services, healthcare, construction and retail.',
+    answer: 'WordPress website design is the design and build of a website on WordPress, the most widely used content management system. It lets you edit pages, blog posts and products yourself. A good WordPress website uses a lightweight theme or custom build, a small number of well-chosen plugins, quality hosting and proper SEO set-up, so it stays fast and secure.',
+    sections: [
+      { eyebrow: 'Custom WordPress', title: 'Custom WordPress website design', html: [
+        'Many WordPress sites are slow because they are built with heavy multipurpose themes and page builders. Our custom WordPress website design uses lightweight, purpose-built themes with editable blocks, so your team gets easy editing without sacrificing speed.',
+        'We design WordPress websites for small businesses, professional firms, charities and WooCommerce shops across the UK — including WordPress website design in London, Manchester and Birmingham, delivered remotely.',
+      ] },
+      { eyebrow: 'Packages', title: 'WordPress website design packages', html: [
+        'Our <a href="/website-design-packages">website design packages</a> can all be built on WordPress: Starter from £100, Standard from £250 and Premium from £500 with a blog and training. Affordable WordPress website design does not mean cutting corners — every site includes security hardening, backups guidance and SEO plugin set-up. For ongoing rankings, see our <a href="/wordpress-seo-services">WordPress SEO services</a>.',
+      ] },
+    ],
     work: ['brightsmile-dental', 'summit-roofing', 'hartley-cole', 'flowfix-plumbing'],
     whyTitle: 'Why choose our WordPress web design agency',
     why: [
@@ -461,6 +542,19 @@ export const LANDING = [
     ],
     workTitle: 'Website redesign results',
     workText: 'Redesigns that improved speed, rankings and enquiries.',
+    answer: 'A website redesign replaces the design, structure or technology of an existing website to improve how it looks, performs and converts. A safe redesign benchmarks current traffic, keeps or redirects every existing URL, improves speed and content, and is tested before launch, so you gain rankings instead of losing them.',
+    sections: [
+      { eyebrow: 'Signs', title: 'Signs your website needs a redesign', list: [
+        'It looks dated next to competitors or does not reflect your business today.',
+        'It is slow or awkward to use on a phone.',
+        'Enquiries have dropped even though traffic has not.',
+        'You cannot update it without paying a developer every time.',
+        'It is built on an outdated platform or has security warnings.',
+      ] },
+      { eyebrow: 'SEO-safe', title: 'Redesign without losing your Google rankings', html: [
+        'The biggest risk in a redesign is losing search traffic. We crawl your current site, export your best-performing pages from Search Console, map every old URL to a new one and test redirects before launch. Read more about <a href="/seo-audit-services">website migration SEO</a> and <a href="/blog/website-redesign-cost-uk">website redesign costs in the UK</a>.',
+      ] },
+    ],
     work: ['summit-roofing', 'harbour-lights', 'voltworks-electrical', 'greenedge-landscapes'],
     whyTitle: 'Why businesses choose our website redesign service',
     why: [
@@ -519,6 +613,13 @@ export const LANDING = [
     ],
     workTitle: 'Affordable web designs for real businesses',
     workText: 'Examples of the clean, practical websites we design for clinics, shops and local service businesses.',
+    answer: 'Affordable website design is a professionally designed website at a lower, fixed price, usually achieved by focusing on the pages and features a small business really needs. Our affordable website design services start at £100 for a one-page site, £250 for five pages and £500 for ten pages, with mobile-friendly design and basic SEO included.',
+    sections: [
+      { eyebrow: 'For small businesses', title: 'Affordable website design for small businesses in the UK', html: [
+        'Most of our clients are sole traders, start-ups and small local businesses who need a professional website without agency prices. Our affordable website designers work to fixed packages, reuse proven layouts where it makes sense and avoid features you will never use — which is how we keep affordable website design in the UK genuinely affordable.',
+        'We also offer affordable ecommerce website design for small shops, affordable WordPress website design for businesses that want to edit their own pages, and <a href="/trades-website-design">affordable website design for tradesmen</a>. Compare all options on our <a href="/website-design-packages">website design packages</a> page.',
+      ] },
+    ],
     work: ['sparkle-shine', 'peak-physio', 'precision-autos', 'copper-kettle'],
     whyTitle: 'Why choose our low cost web design company?',
     why: [
@@ -547,6 +648,8 @@ export const LANDING = [
   },
 ];
 
+LANDING.push(...DESIGN_PAGES, ...INDUSTRY_PAGES, ...SEO_PAGES);
+
 /* ---------------- Locations hub ---------------- */
 export const LOCATIONS_PAGE = {
   route: '/locations', slug: 'locations', kind: 'hub', crumb: 'Locations',
@@ -563,10 +666,21 @@ export function faqHtml(faqs) {
   return `<div class="faq" data-reveal>${faqs.map(([q, a]) => `<details><summary>${esc(q)}<i aria-hidden="true"></i></summary><div class="faq__a"><p>${esc(a)}</p></div></details>`).join('')}</div>`;
 }
 
+const GROUP_OF = (x) => x.group || (x.kind === 'city' ? 'city' : 'service');
 function relatedLinks(d) {
-  const all = [...LANDING.filter((x) => x.route !== d.route).map((x) => [x.crumb, x.route]), ['Web Design Services', '/services'], ['Portfolio', '/portfolio']];
+  const g = GROUP_OF(d);
+  const same = LANDING.filter((x) => x.route !== d.route && GROUP_OF(x) === g);
+  const other = LANDING.filter((x) => x.route !== d.route && GROUP_OF(x) !== g && (x.core || x.kind === 'city'));
+  const all = [...[...same, ...other].map((x) => [x.crumb, x.route]), ['Web Design Services', '/services'], ['Website Generator', '/affordable-website-design-generator'], ['Portfolio', '/portfolio']];
   return `<ul class="industry-cloud" data-stagger=".03">${all.map(([l, h]) => `<li><a href="${h}">${esc(l)}</a></li>`).join('')}</ul>`;
 }
+
+const sectionsHtml = (list) => (list || []).map((x) => `<section class="section--tight"${x.id ? ` id="${x.id}"` : ''}>
+  <div class="container cs-two">
+    <div>${x.eyebrow ? `<p class="eyebrow" data-reveal>${esc(x.eyebrow)}</p>` : ''}<h2 class="h-md" data-split>${esc(x.title)}</h2></div>
+    <div data-reveal>${(x.html || []).map((t) => `<p class="cs-text">${t}</p>`).join('')}${x.list ? `<ul class="lp-list">${x.list.map((t) => `<li>${t}</li>`).join('')}</ul>` : ''}${x.after ? x.after.map((t) => `<p class="cs-text">${t}</p>`).join('') : ''}</div>
+  </div>
+</section>`).join('\n');
 
 export function landingPage(d, SITE) {
   const schema = [
@@ -574,11 +688,11 @@ export function landingPage(d, SITE) {
       '@context': 'https://schema.org', '@type': 'Service', name: strip(d.h1), serviceType: d.serviceType || 'Web design', description: d.description,
       provider: { '@type': 'ProfessionalService', name: 'The Fast Designs', url: SITE.url + '/' },
       areaServed: d.city ? { '@type': d.city === 'Suffolk' ? 'AdministrativeArea' : 'City', name: d.city } : { '@type': 'Country', name: 'United Kingdom' },
-      ...(d.pricing ? { offers: d.pricing.pkgs.map(([n, , p]) => ({ '@type': 'Offer', name: n, priceCurrency: 'GBP', price: (p.match(/[\d,]+/) || ['0'])[0].replace(/,/g, '') })) } : {}),
+      ...(d.pricing && d.pricing.pkgs.every(([, , p]) => /\d/.test(p)) ? { offers: d.pricing.pkgs.map(([n, , p]) => ({ '@type': 'Offer', name: n, priceCurrency: 'GBP', price: (p.match(/[\d,]+/) || ['0'])[0].replace(/,/g, '') })) } : {}),
     },
     faqSchema(d.faqs),
   ];
-  const work = d.work.map((s) => PORTFOLIO.find((p) => p.slug === s)).filter(Boolean);
+  const work = (d.work || []).map((s) => PORTFOLIO.find((p) => p.slug === s)).filter(Boolean);
   const body = `
 <section class="phero">
   <div class="phero__bg"><div class="grid-bg"></div></div>
@@ -595,10 +709,14 @@ export function landingPage(d, SITE) {
   </div>
 </section>
 
+${d.answer ? `<section class="section--tight" style="padding-bottom:0">
+  <div class="container"><div class="lp-answer" data-reveal><p class="eyebrow">Quick answer</p><p>${d.answer}</p></div></div>
+</section>` : ''}
+
 <section class="section--tight">
   <div class="container cs-two">
     <div><h2 class="h-md" data-split>${esc(d.introTitle)}</h2></div>
-    <div data-reveal>${d.intro.map((t) => `<p class="cs-text">${esc(t)}</p>`).join('')}</div>
+    <div data-reveal>${d.intro.map((t) => `<p class="cs-text">${d.rich ? t : esc(t)}</p>`).join('')}</div>
   </div>
 </section>
 
@@ -609,13 +727,15 @@ export function landingPage(d, SITE) {
   </div>
 </section>
 
-<section class="section--tight">
+${sectionsHtml(d.sections)}
+
+${work.length ? `<section class="section--tight">
   <div class="container">
     <div class="shead"><div><p class="eyebrow" data-reveal>Our work</p><h2 class="h-lg" data-split>${esc(d.workTitle)}</h2><p data-reveal>${esc(d.workText)}</p></div><a href="/portfolio" class="btn btn--ghost" data-magnetic data-reveal><span>View full portfolio</span><i class="btn__arrow" aria-hidden="true">→</i></a></div>
     <div class="work-grid work-grid--stagger">${work.map((p, i) => workCard(p, i + 2, { h: 'h3', context: d.crumb })).join('')}</div>
     <p class="cs-note" data-reveal>These are design concepts for fictional businesses, created by our team to show the kind of websites we build.</p>
   </div>
-</section>
+</section>` : ''}
 
 ${d.towns ? `<section class="section--tight">
   <div class="container">
@@ -633,8 +753,8 @@ ${d.areas ? `<section class="section--tight">
 
 <section class="section">
   <div class="container">
-    <div class="shead"><div><p class="eyebrow" data-reveal>How we work</p><h2 class="h-lg" data-split>From first call to launch in weeks</h2></div></div>
-    <div class="lp-process" data-stagger=".08">${PROCESS.map(([h, t, p], i) => `<div><span class="lp-process__n">${String(i + 1).padStart(2, '0')}</span><small>${t}</small><h3>${h}</h3><p>${esc(p)}</p></div>`).join('')}</div>
+    <div class="shead"><div><p class="eyebrow" data-reveal>How we work</p><h2 class="h-lg" data-split>${esc(d.processTitle || 'From first call to launch in weeks')}</h2></div></div>
+    <div class="lp-process" data-stagger=".08">${(d.process || PROCESS).map(([h, t, p], i) => `<div><span class="lp-process__n">${String(i + 1).padStart(2, '0')}</span><small>${t}</small><h3>${h}</h3><p>${esc(p)}</p></div>`).join('')}</div>
   </div>
 </section>
 
@@ -645,13 +765,13 @@ ${d.areas ? `<section class="section--tight">
   </div>
 </section>
 
-${d.slug === 'affordable' ? `<section class="section--tight">
+${d.slug === 'affordable' || d.genCat ? `<section class="section--tight">
   <div class="container">
     <div class="cta" data-reveal="scale" style="text-align:left">
       <p class="eyebrow">New · Free tool</p>
       <h2 class="h-lg">Try our affordable website design generator</h2>
       <p>Pick your business type, add your details and preview your new website in under a minute — 50 business types, 5 templates each. Free to try, live from £100.</p>
-      <div class="cta__actions" style="justify-content:flex-start"><a href="/affordable-website-design-generator" class="btn btn--primary btn--lg" data-magnetic><span>Build my free preview</span><i class="btn__arrow" aria-hidden="true">→</i></a></div>
+      <div class="cta__actions" style="justify-content:flex-start"><a href="/affordable-website-design-generator${d.genCat ? '#cat=' + d.genCat : ''}" class="btn btn--primary btn--lg" data-magnetic><span>Build my free preview</span><i class="btn__arrow" aria-hidden="true">→</i></a></div>
     </div>
   </div>
 </section>` : ''}
@@ -678,7 +798,7 @@ ${d.pricing ? `<section class="section">
   </div>
 </section>
 
-${d.slug === 'affordable' ? blogRelatedHtml() : ''}
+${d.slug === 'affordable' || d.blog ? blogRelatedHtml() : ''}
 
 <section class="section--tight">
   <div class="container">
@@ -707,7 +827,9 @@ export function locationsPage(SITE) {
   const faqs = [
     ['Is there a web design agency near me?', 'The Fast Designs works with businesses across the whole of the UK. Whether you are in London, Manchester, Birmingham, Suffolk or anywhere else, you get the same senior team, fixed pricing and fast turnaround.'],
     ['Do I need a local web designer?', 'Not necessarily. What matters is a team that understands your market and local search. We research your area, competitors and local keywords for every project, and run everything smoothly over video calls and live previews.'],
-    ['Which areas do you cover?', 'We work with clients throughout England, Scotland, Wales and Northern Ireland, with dedicated pages for London, Manchester, Birmingham and Suffolk.'],
+    ['Which areas do you cover?', 'We work with clients throughout England, Scotland, Wales and Northern Ireland, with dedicated pages for London, Manchester, Birmingham, Suffolk and Ipswich.'],
+    ['Are there affordable website design services near me?', 'Yes. Our website design packages start at £100 for a one-page website, £250 for up to five pages and £500 for up to ten pages, available to businesses anywhere in the UK.'],
+    ['How do I choose between website design companies near me?', 'Compare fixed prices, portfolios, what is included (especially SEO and mobile design), who owns the finished website and how quickly they reply. A local office matters less than a clear process and good communication.'],
   ];
   const body = `
 <section class="phero">
@@ -738,6 +860,35 @@ export function locationsPage(SITE) {
   </div>
 </section>
 
+<section class="section--tight">
+  <div class="container cs-two">
+    <div><p class="eyebrow" data-reveal>Choosing locally</p><h2 class="h-md" data-split>Website designers near me: what to look for</h2></div>
+    <div data-reveal>
+      <p class="cs-text">When you search for website designers near you, you will find everyone from freelancers to large website design companies. Distance matters far less than it used to — most projects run on video calls and shared previews — but local knowledge still matters. Look for a website design service that:</p>
+      <ul class="lp-list">
+        <li>Researches how customers search in your area, not just generic keywords.</li>
+        <li>Shows clear, fixed prices before you commit.</li>
+        <li>Has a portfolio of websites for businesses like yours, which you can test on your phone.</li>
+        <li>Includes local SEO basics: location content, schema markup and Google Business Profile advice.</li>
+        <li>Lets you own your domain, website and content.</li>
+      </ul>
+      <p class="cs-text">Our local website design packages start at £100, so affordable website design near you does not have to mean a DIY builder. For more visibility in your town, add our <a href="/local-seo-services">local SEO services</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight">
+  <div class="container cs-two">
+    <div><p class="eyebrow" data-reveal>Local business websites</p><h2 class="h-md" data-split>Local business website design that works anywhere in the UK</h2></div>
+    <div data-reveal>
+      <p class="cs-text">A local business website has one job: turn people searching nearby into calls, bookings and visits. We design every local website around that job, with click-to-call buttons, service-area pages, opening hours, maps and reviews, all fast on mobile.</p>
+      <p class="cs-text">As well as the city and county pages above, we regularly design websites for businesses in towns across England, Scotland, Wales and Northern Ireland. Wherever you are, you get the same team, the same fixed prices and the same turnaround — see our <a href="/small-business-website-design">small business website design</a> and <a href="/website-design-packages">website design packages</a>.</p>
+    </div>
+  </div>
+</section>
+
+{{EXPLORE}}
+
 <section class="section">
   <div class="container faq-wrap">
     <div><p class="eyebrow" data-reveal>FAQ</p><h2 class="h-lg" data-split>Web design near me FAQs</h2></div>
@@ -749,4 +900,21 @@ export function locationsPage(SITE) {
   <div class="container"><div class="cta" data-reveal="scale"><p class="eyebrow">Wherever you are</p><h2 class="h-lg">Let’s build your new website.</h2><p>Get a fixed-price proposal within 48 hours.</p><div class="cta__actions"><a href="/get-a-quote" class="btn btn--primary btn--lg" data-magnetic><span>Get a Free Quote</span><i class="btn__arrow" aria-hidden="true">→</i></a></div></div></div>
 </section>`;
   return { meta: { route: d.route, slug: 'landing', crumb: 'Locations', priority: 0.8, title: d.title, description: d.description, schema: [faqSchema(faqs)] }, body };
+}
+
+/* ---------------- Site-wide "explore" block (internal links by intent) ---------------- */
+export function exploreHtml(title = 'Find the right service for your business') {
+  const by = (g) => LANDING.filter((x) => (x.group || (x.kind === 'city' ? 'city' : 'service')) === g);
+  const cols = [
+    ['Website design services', 'Fixed-price websites, online shops and custom builds.', [...by('design'), ...by('service')]],
+    ['Websites by business type', 'Designs shaped around how your customers choose.', [...by('industry'), { crumb: 'Free Website Generator', route: '/affordable-website-design-generator' }]],
+    ['SEO services', 'Get found on Google once your website is live.', by('seo')],
+    ['Web design near you', 'Local pages for the areas we work with most.', [...by('city'), { crumb: 'All locations', route: '/locations' }]],
+  ];
+  return `<section class="section--tight" aria-labelledby="explore-title">
+  <div class="container">
+    <div class="shead"><div><p class="eyebrow" data-reveal>Explore</p><h2 id="explore-title" class="h-lg" data-split>${esc(title)}</h2></div></div>
+    <div class="explore" data-stagger=".06">${cols.map(([h, p, items]) => `<div><h3>${esc(h)}</h3><p>${esc(p)}</p><ul>${items.map((x) => `<li><a href="${x.route}">${esc(x.crumb)}</a></li>`).join('')}</ul></div>`).join('')}</div>
+  </div>
+</section>`;
 }

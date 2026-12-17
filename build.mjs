@@ -7,7 +7,7 @@ import { SITE, NAV } from './site.config.mjs';
 import { renderArt } from './src/art.mjs';
 import { PORTFOLIO, CASE_STUDIES } from './src/portfolio.mjs';
 import { workCard, portfolioFilters, caseCard, caseStudyPage } from './src/case-study.mjs';
-import { LANDING, landingPage, locationsPage } from './src/landing.mjs';
+import { LANDING, landingPage, locationsPage, exploreHtml } from './src/landing.mjs';
 import { POSTS } from './src/blog.mjs';
 import { blogIndexPage, blogPostPage } from './src/blog-page.mjs';
 import { generatorPage, CATEGORIES, GROUPS, TEMPLATES } from './src/generator-page.mjs';
@@ -94,6 +94,10 @@ function footer() {
           <li><a href="/website-redesign">Website Redesign</a></li>
           <li><a href="/affordable-web-design">Affordable Web Design</a></li>
           <li><a href="/affordable-website-design-generator">Website Generator</a></li>
+          <li><a href="/website-design-packages">Website Design Packages</a></li>
+          <li><a href="/small-business-website-design">Small Business Websites</a></li>
+          <li><a href="/seo-services">SEO Services</a></li>
+          <li><a href="/local-seo-services">Local SEO Services</a></li>
         </ul>
       </div>
       <div>
@@ -153,10 +157,11 @@ function layout({ meta, body, route }) {
     image: og,
     email: SITE.email,
     description: SITE.description,
-    areaServed: [{ '@type': 'Country', name: 'United Kingdom' }, ...['London', 'Manchester', 'Birmingham'].map((name) => ({ '@type': 'City', name })), { '@type': 'AdministrativeArea', name: 'Suffolk' }],
+    areaServed: [{ '@type': 'Country', name: 'United Kingdom' }, ...['London', 'Manchester', 'Birmingham', 'Ipswich'].map((name) => ({ '@type': 'City', name })), { '@type': 'AdministrativeArea', name: 'Suffolk' }],
     priceRange: '££',
     sameAs: SITE.social.map((s) => s.href),
-    knowsAbout: ['Web Design', 'Web Development', 'Ecommerce Web Design', 'Shopify Web Development', 'WordPress Web Design', 'Website Redesign', 'Search Engine Optimization', 'Core Web Vitals'],
+    knowsAbout: ['Web Design', 'Web Development', 'Ecommerce Web Design', 'Shopify Web Development', 'WordPress Web Design', 'Website Redesign', 'Search Engine Optimization', 'Local SEO', 'Technical SEO', 'Ecommerce SEO', 'Small Business Website Design', 'Core Web Vitals'],
+    '@id': SITE.url + '/#organization',
   };
   const schemas = [org, breadcrumbs, ...(meta.schema || [])].filter(Boolean);
 
@@ -209,6 +214,48 @@ ${footer()}
 `;
 }
 
+
+// llms.txt — a plain summary of the business and its key pages for AI assistants (https://llmstxt.org)
+function llmsTxt(pages) {
+  const list = pages.map((x) => x.meta).filter((m) => m.route !== '/404' && !m.noindex);
+  const pick = (test) => list.filter(test).map((m) => `- [${m.title.replace(/ \| The Fast Designs$/, '').replace(/&amp;/g, '&')}](${SITE.url}${m.route === '/' ? '/' : m.route}): ${m.description.replace(/&amp;/g, '&')}`).join('\n');
+  const seo = (m) => /seo/.test(m.route) && !m.route.startsWith('/blog');
+  const city = (m) => /^\/web-design-(london|manchester|birmingham|suffolk|ipswich)$/.test(m.route) || m.route === '/locations';
+  const blog = (m) => m.route.startsWith('/blog');
+  const work = (m) => m.route.startsWith('/work') || ['/portfolio', '/case-studies'].includes(m.route);
+  const core = (m) => ['/', '/services', '/get-a-quote', '/contact', '/testimonials', '/affordable-website-design-generator'].includes(m.route);
+  const svc = (m) => !seo(m) && !city(m) && !blog(m) && !work(m) && !core(m);
+  return `# ${SITE.name}
+
+> ${SITE.name} is a UK web design agency that designs and builds fast, mobile-friendly, SEO-ready websites, online shops and web apps for small businesses. Website design packages are fixed-price: Starter from £100 (one page), Standard from £250 (up to five pages) and Premium from £500 (up to ten pages). It also offers SEO services, local SEO and SEO audits. It works remotely with businesses across the UK. Contact: ${SITE.email}.
+
+Key facts:
+- Fixed-price website design packages from £100; quotes are returned within 48 hours.
+- Most small business websites go live within one to two weeks.
+- Every website includes mobile-first design, on-page SEO basics, schema markup and a sitemap. Clients own their domain, content and website.
+- A free website design generator lets visitors preview a website for 50 business types before ordering.
+- Portfolio items are design concepts for fictional businesses, labelled as such.
+
+## Main pages
+${pick(core)}
+
+## Website design services
+${pick(svc)}
+
+## SEO services
+${pick(seo)}
+
+## Locations
+${pick(city)}
+
+## Portfolio and concept studies
+${pick(work)}
+
+## Guides
+${pick(blog)}
+`;
+}
+
 const BUILD = Date.now().toString(36);
 let CSS = '';
 const minifyCss = (css) => css.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').replace(/\s*([{}:;,>])\s*/g, '$1').replace(/;}/g, '}').trim();
@@ -242,6 +289,7 @@ async function build() {
 
   const tokens = {
     '{{EMAIL}}': SITE.email,
+    '{{EXPLORE}}': exploreHtml(),
     '{{PORTFOLIO_FILTERS}}': portfolioFilters(PORTFOLIO),
     '{{PORTFOLIO_GRID}}': PORTFOLIO.map(workCard).join('\n'),
     '{{CASE_GRID}}': CASE_STUDIES.map(caseCard).join('\n'),
@@ -269,7 +317,8 @@ ${routes
 </urlset>
 `;
   await fs.writeFile(path.join(DIST, 'sitemap.xml'), sitemap);
-  await fs.writeFile(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE.url}/sitemap.xml\n`);
+  await fs.writeFile(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\n# AI search and assistant crawlers are welcome\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: Claude-SearchBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: Applebot-Extended\nAllow: /\n\nSitemap: ${SITE.url}/sitemap.xml\n`);
+  await fs.writeFile(path.join(DIST, 'llms.txt'), llmsTxt(pages));
 
   // Inject runtime config for the forms
   for (const f of ['main.js', 'generator.js']) {
