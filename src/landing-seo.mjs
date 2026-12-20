@@ -53,7 +53,7 @@ export const SEO_PAGES = [
         eyebrow: 'Cost', title: 'How much do SEO services cost in the UK?',
         html: [
           'SEO costs in the UK vary widely. As a rough guide from quotes we see, freelance SEO consultants often charge from a few hundred pounds a month, small agencies from around £500 a month and larger agencies several thousand pounds a month. One-off SEO audits range from a couple of hundred pounds to well over £1,000 depending on the size of the site.',
-          'What you pay should match the opportunity. A plumber covering one town does not need the same SEO management as a national ecommerce store. That is why we quote after a free review, keep everything fixed-price and explain exactly what each month buys. Ask for a quote and you will have a clear number within 48 hours.',
+          'What you pay should match the opportunity. A plumber covering one town does not need the same SEO management as a national ecommerce store. That is why we quote after a free review, keep everything fixed-price and explain exactly what each month buys. Ask for a quote and you will have a clear number within 48 hours. For a full breakdown, read <a href="/blog/how-much-does-seo-cost-uk">how much SEO costs in the UK</a>.',
         ],
       },
       {

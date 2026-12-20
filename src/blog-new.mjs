@@ -22,6 +22,10 @@ const SRC = {
   redirects: ['Redirects and Google Search — Google Search Central', 'https://developers.google.com/search/docs/crawling-indexing/301-redirects'],
   siteMove: ['Site moves with URL changes — Google Search Central', 'https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes'],
   lbp: ['Business profile guidelines — Google Business Profile Help', 'https://support.google.com/business/answer/3038177'],
+  whito: ['UK SEO pricing data: 45 published monthly prices — Whito (Oct 2026)', 'https://whito.co.uk/research/uk-seo-pricing-data/'],
+  ahrefs: ['SEO pricing: survey of 439 SEO providers — Ahrefs', 'https://ahrefs.com/blog/seo-pricing/'],
+  needSeo: ['Do you need an SEO? — Google Search Central', 'https://developers.google.com/search/docs/fundamentals/do-i-need-seo'],
+  starter: ['SEO Starter Guide — Google Search Central', 'https://developers.google.com/search/docs/fundamentals/seo-starter-guide'],
 };
 
 export const NEW_POSTS = [
@@ -460,5 +464,195 @@ export const NEW_POSTS = [
 <h3>Which is better for SEO?</h3>
 <p>Neither has a built-in advantage. Google ranks pages on relevance, quality and experience. A fast, mobile-friendly site with unique titles and helpful content will do well on either platform.</p>`,
     sources: [SRC.w3techs, SRC.wpSecurity, SRC.cwv, SRC.mobileFirst, SRC.https],
+  },
+  /* ------------------------------------------------------------------ */
+  {
+    slug: 'how-much-does-seo-cost-uk',
+    title: 'How Much Does SEO Cost in the UK? Prices, Packages and What You Get',
+    metaTitle: 'How Much Does SEO Cost in the UK? 2026 Prices Explained',
+    description: 'How much does SEO cost in the UK? Real published prices, monthly SEO packages, local SEO and audit costs, plus how to tell good value from a bad deal.',
+    date: '2026-12-20', category: 'Pricing', readMins: 8,
+    excerpt: 'Published UK SEO prices range from under £100 to over £5,000 a month. Here is what each price band usually buys, and how to work out what your business should spend.',
+    body: `
+<p>Ask five SEO companies for a price and you will probably get five very different numbers. One offers “first-page rankings” for £99 a month; another wants £3,000 before they will even talk. Both are selling “SEO”, so it is hard to know which is a bargain and which is a waste of money.</p>
+<p>This guide uses published UK prices to show what SEO really costs, what you get at each level, and how a small business can decide what to spend. If you just want a quick answer: <strong>most UK small businesses pay somewhere between a few hundred pounds and around £1,000 a month for ongoing SEO</strong>, with one-off audits and local SEO set-ups costing less.</p>
+
+<h2>What UK SEO companies actually charge</h2>
+<p>The most useful UK data we have found comes from Whito, which collected 45 published monthly SEO prices from 16 UK providers’ own pricing pages in June 2026. Across all of them, the <strong>median monthly price was £799</strong>, and the median entry-level tier was £447. The prices fell into three clear groups:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Price band</th><th>Monthly cost (ex VAT)</th><th>Who usually sells it</th></tr></thead>
+<tbody>
+<tr><td>Budget</td><td>£99–£300</td><td>Freelancers and low-cost packages, often limited to reporting and small fixes</td></tr>
+<tr><td>Mainstream</td><td>£350–£1,000</td><td>Small agencies and experienced consultants working with local and small businesses</td></tr>
+<tr><td>Established agency</td><td>£1,500–£5,000+</td><td>Larger agencies with content, digital PR and technical teams</td></tr>
+</tbody></table></div>
+<p>Published prices are almost always quoted before VAT, so add 20% if your SEO provider is VAT-registered and you are not.</p>
+<p>For a wider view, Ahrefs surveyed 439 SEO providers (mostly outside the UK, priced in US dollars). The most common monthly retainer was $501–$1,000, chosen by about one in five respondents, and the most common hourly rate was $75–$100. The pattern matches the UK data: most professional SEO work sits in the mid hundreds to low thousands per month.</p>
+
+<h2>What SEO costs for different types of work</h2>
+<p>Not every business needs a monthly retainer. These are the main ways SEO is sold, with typical UK price ranges based on the published prices above and the quotes we see:</p>
+<ul>
+<li><strong>One-off SEO audit</strong>: usually from a couple of hundred pounds for a small site to well over £1,000 for a large ecommerce store. You get a prioritised list of problems to fix. See our <a href="/seo-audit-services">SEO audit services</a>.</li>
+<li><strong>Local SEO set-up</strong>: a one-off project covering your Google Business Profile, directory listings (citations), reviews process and location pages. It is often the best value for trades and local services. See <a href="/local-seo-services">local SEO services</a>.</li>
+<li><strong>Monthly SEO packages</strong>: an ongoing allowance of technical fixes, content and link-earning work, usually in the mainstream £350–£1,000 band for small businesses.</li>
+<li><strong>Hourly or day-rate consulting</strong>: useful if you have a developer or marketer in-house and just need expert direction.</li>
+<li><strong>Project fees</strong>: for jobs with a clear end, such as a website migration, a content plan or a set of new service pages.</li>
+</ul>
+
+<h2>Why SEO prices vary so much</h2>
+<p>The price depends far more on the work involved than on the word “SEO”. The biggest factors are:</p>
+<ul>
+<li><strong>Competition.</strong> Ranking a roofer in a market town is a very different job from ranking a national online shop or a London law firm.</li>
+<li><strong>Your starting point.</strong> A slow, outdated website with technical errors needs fixing before content can do its job.</li>
+<li><strong>Scope.</strong> One location and five services is a small project. Twenty locations and a 2,000-product catalogue is not.</li>
+<li><strong>Content.</strong> Writing good service pages and guides takes time, and it is often the largest part of a monthly SEO budget.</li>
+<li><strong>Who does the work.</strong> A senior consultant costs more per hour than a junior, but often achieves more in fewer hours.</li>
+</ul>
+
+<h2>What you should get at each price</h2>
+<h3>Under £300 a month</h3>
+<p>At this level, expect a limited amount of hands-on work: monitoring, a short report, and a few on-page fixes each month. It can suit a sole trader in a quiet local market, especially after a one-off local SEO set-up. Be cautious of anyone promising big results here. There simply are not enough hours in the budget.</p>
+<h3>£350 to £1,000 a month</h3>
+<p>This is where most small business SEO sits. A good package should include technical fixes, keyword research, improvements to existing pages, a new piece of content or two each month, local SEO work and a clear monthly report using your own Google Search Console data.</p>
+<h3>£1,500 a month and above</h3>
+<p>Larger budgets pay for more content, digital PR and link-earning campaigns, deeper technical work and dedicated account management. It makes sense for competitive national markets and ecommerce stores with a lot of revenue at stake.</p>
+
+<h2>Red flags: when cheap SEO costs more</h2>
+<p>Google’s own guidance on hiring an SEO warns that <strong>no one can guarantee a number-one ranking on Google</strong>. Treat these as warning signs, whatever the price:</p>
+<ul>
+<li>Guaranteed rankings or “page one in 30 days”.</li>
+<li>Hundreds of backlinks for a small monthly fee. Bought links can lead to penalties.</li>
+<li>No access to your own Google Search Console, Analytics or Google Business Profile.</li>
+<li>Vague reports full of charts but no explanation of the work done.</li>
+<li>Long contracts with no clear list of monthly deliverables.</li>
+</ul>
+
+<h2>How much should a small business spend on SEO?</h2>
+<p>A simple way to set a budget is to work backwards from what a new customer is worth. If a typical job is worth £400 profit and good SEO could bring in five extra jobs a month, that is £2,000 of profit a month. Spending £500 on SEO would be sensible if the work is realistic for your market. If a customer is worth £20, the same budget is much harder to justify.</p>
+<p>Also remember that SEO compounds. The pages and links you build keep working after the month you paid for them, unlike paid adverts, which stop the moment you stop paying. That is why most businesses see SEO as a three to six month commitment before judging results.</p>
+
+<h2>Ways to keep SEO costs down</h2>
+<ul>
+<li><strong>Start with a one-off audit or local SEO set-up</strong> before committing to a monthly retainer.</li>
+<li><strong>Fix the basics yourself.</strong> Google’s free SEO Starter Guide covers titles, descriptions and helpful content in plain English.</li>
+<li><strong>Write first drafts.</strong> You know your services best. An SEO can then edit and optimise them.</li>
+<li><strong>Ask for reviews.</strong> It costs nothing and helps local rankings and conversions.</li>
+<li><strong>Build SEO in from the start.</strong> It is much cheaper than fixing a site later. Our <a href="/seo-website-design">SEO website design</a> includes the on-page basics in every package.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>How much does SEO cost per month in the UK?</h3>
+<p>Published UK prices range from under £100 to over £5,000 a month, with a median of around £799 across the providers Whito reviewed. Most small businesses pay in the £350 to £1,000 range.</p>
+<h3>Is cheap SEO worth it?</h3>
+<p>Low-cost SEO can work for a small local business if it is honest about its limits and focuses on the basics, such as your Google Business Profile and on-page fixes. Avoid anything that promises guaranteed rankings or bulk backlinks.</p>
+<h3>How much does local SEO cost?</h3>
+<p>Local SEO is often sold as a one-off set-up followed by light monthly support. For a single-location business it is usually one of the most affordable forms of SEO, because the competition is limited to your area.</p>
+<h3>How long before SEO pays for itself?</h3>
+<p>Quick technical and on-page wins can show within weeks, but most small businesses need three to six months of consistent work to see meaningful growth in enquiries.</p>
+<p>Want a clear number for your business? Our <a href="/seo-services">SEO services for small businesses</a> start with a free review, and you get a fixed-price plan within 48 hours.</p>`,
+    sources: [SRC.whito, SRC.ahrefs, SRC.needSeo, SRC.starter],
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    slug: 'how-to-write-a-website-design-brief',
+    title: 'How to Write a Website Design Brief (With a Free Template)',
+    metaTitle: 'How to Write a Website Design Brief | Free Template',
+    description: 'Learn how to write a website design brief that gets accurate quotes and a better website. Covers goals, pages, budget and content, with a free template to copy.',
+    date: '2026-12-20', category: 'Guides', readMins: 8,
+    excerpt: 'A good website design brief gets you accurate quotes, fewer surprises and a website that does its job. Here is what to include, with a template you can copy.',
+    body: `
+<p>The quality of a website often depends on what happens before any design starts. Send a web designer “I need a website, how much?” and you will get a vague quote and a lot of questions. Send a clear <strong>website design brief</strong> and you will get an accurate price, a realistic timeline and a site that fits your business from the first draft.</p>
+<p>You don’t need marketing jargon or a 20-page document. A useful brief for a small business fits on one or two pages. Below we explain each section, then give you a template to copy.</p>
+
+<h2>What is a website design brief?</h2>
+<p>A website design brief is a short document that explains what your business does, what the website needs to achieve, who it is for and what it should include. It gives every designer you contact the same information, so their quotes can be compared fairly. Later it becomes the checklist you use to judge whether the finished site does what you asked.</p>
+
+<h2>Why a brief saves you money</h2>
+<ul>
+<li><strong>Accurate quotes.</strong> Designers price the work you need, not a guess with padding for unknowns.</li>
+<li><strong>Fewer revisions.</strong> Clear direction means less back-and-forth on the design.</li>
+<li><strong>No surprise extras.</strong> Features such as booking, online payments or a blog are agreed up front.</li>
+<li><strong>A better result.</strong> The website is built around your goals, not around a template.</li>
+</ul>
+
+<h2>What to include in a website design brief</h2>
+<h3>1. About your business</h3>
+<p>Two or three sentences on what you do, where you work and what makes you different. Include your business name, the areas you cover and how long you have been trading. Avoid slogans. Write it the way you would explain it to a new customer.</p>
+<h3>2. The goal of the website</h3>
+<p>This is the most important section. What should a visitor do? Common goals are phone calls, quote requests, bookings, online sales or simply building trust before a meeting. Pick one main goal and no more than two secondary ones. If you can, add a number: “ten quote requests a month” is more useful than “more leads”.</p>
+<h3>3. Your customers</h3>
+<p>Who are they, and what do they need to know before they contact you? A homeowner with a leaking roof wants speed and reassurance. A business choosing an accountant wants expertise and fair fees. Note the questions customers ask you most often. They make excellent website content.</p>
+<h3>4. Pages and features</h3>
+<p>List the pages you think you need, such as Home, Services (or one page per service), About, Prices, Gallery, Reviews, FAQs and Contact. Then list any features:</p>
+<ul>
+<li>Contact or quote form</li>
+<li>Online booking or appointments</li>
+<li>Online shop and payments</li>
+<li>Blog or news section</li>
+<li>Photo gallery or portfolio</li>
+<li>Google Map, opening hours and service areas</li>
+<li>Integrations such as email marketing or a booking system you already use</li>
+</ul>
+<p>Mark each feature as “must have” or “nice to have”. It helps the designer suggest a phased approach if the budget is tight.</p>
+<h3>5. Design preferences</h3>
+<p>Share your logo, brand colours and fonts if you have them. Then list two or three websites you like and say why, for example “clean and simple”, “great photos” or “easy to find the prices”. Websites you dislike are just as useful. You don’t need to choose a design. You only need to give the designer a direction.</p>
+<h3>6. Content: who provides what</h3>
+<p>Content is the most common cause of delays. Say whether you will write the text and supply photos, or need help with copywriting, photography or stock images. If you already have a website, say which content can be reused.</p>
+<h3>7. Your existing website and SEO</h3>
+<p>If you have a current site, include the address and anything that works well, such as pages that bring in enquiries or rank on Google. A redesign should keep or redirect those pages, or you risk losing your rankings. Mention the keywords or services you most want to be found for, and whether you need ongoing <a href="/seo-services">SEO</a> after launch.</p>
+<h3>8. Technical requirements</h3>
+<p>Do you want to edit the site yourself? Do you already own a domain name or hosting? Do you need cookie consent, accessibility features or specific legal pages? If you are not sure, say so. A good designer will advise you.</p>
+<h3>9. Budget</h3>
+<p>Many people leave this out, worried they will be overcharged. In practice, a budget range helps designers recommend the right solution instead of quoting for something you can’t afford. For reference, our <a href="/website-design-packages">website design packages</a> start at £100, £250 and £500, and our guide to <a href="/blog/how-much-does-a-website-cost-uk">website costs in the UK</a> covers the wider market.</p>
+<h3>10. Timeline</h3>
+<p>Give your ideal launch date and any fixed deadlines, such as a business opening, a trade show or a seasonal peak. Most small business websites take one to two weeks once the content is ready. Larger or bespoke projects take longer.</p>
+
+<h2>Free website design brief template</h2>
+<p>Copy this into an email or document and fill in each line. Short answers are fine.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Section</th><th>Your answer</th></tr></thead>
+<tbody>
+<tr><td>Business name and what you do</td><td>e.g. Harper Plumbing, domestic plumbing and heating</td></tr>
+<tr><td>Areas you cover</td><td>e.g. Ipswich and 15 miles around</td></tr>
+<tr><td>Main goal of the website</td><td>e.g. More quote requests and emergency calls</td></tr>
+<tr><td>Who your customers are</td><td>e.g. Homeowners and landlords</td></tr>
+<tr><td>Top 3 customer questions</td><td>e.g. Price, availability, Gas Safe registration</td></tr>
+<tr><td>Pages needed</td><td>e.g. Home, Services, Boilers, Bathrooms, Reviews, Contact</td></tr>
+<tr><td>Must-have features</td><td>e.g. Quote form, click-to-call, reviews</td></tr>
+<tr><td>Nice-to-have features</td><td>e.g. Online booking</td></tr>
+<tr><td>Logo, colours and fonts</td><td>e.g. Logo attached, navy and orange</td></tr>
+<tr><td>Websites you like (and why)</td><td>Two or three links with a short reason</td></tr>
+<tr><td>Content: who writes it, photos</td><td>e.g. I need help with the text, I have photos</td></tr>
+<tr><td>Existing website and domain</td><td>Website address, domain provider</td></tr>
+<tr><td>Keywords to be found for</td><td>e.g. plumber Ipswich, boiler repair Ipswich</td></tr>
+<tr><td>Do you want to edit the site?</td><td>Yes / No / Not sure</td></tr>
+<tr><td>Budget range</td><td>e.g. £250–£500</td></tr>
+<tr><td>Ideal launch date</td><td>Date and any fixed deadlines</td></tr>
+</tbody></table></div>
+
+<h2>Common mistakes to avoid</h2>
+<ul>
+<li><strong>Describing the design instead of the problem.</strong> “I want a big slider” matters less than “customers can’t find our prices”.</li>
+<li><strong>Listing every possible feature.</strong> Each extra adds cost and complexity. Start with what drives enquiries.</li>
+<li><strong>Forgetting mobile.</strong> Most local searches happen on phones, so tell your designer how customers will use the site on the move.</li>
+<li><strong>Ignoring your current rankings.</strong> If an old page brings in work, make sure the new site keeps it or redirects it.</li>
+<li><strong>No decision-maker.</strong> Agree who signs off the design, so feedback doesn’t arrive from five directions.</li>
+</ul>
+
+<h2>Skip the blank page: preview your website first</h2>
+<p>Not sure what you want yet? Our free <a href="/affordable-website-design-generator">website design generator</a> lets you enter your business details, choose from five templates and preview a website in under a minute. Your preview link works as a ready-made visual brief: send it with your order and we can see exactly what you have in mind.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>How long should a website design brief be?</h3>
+<p>For a small business website, one or two pages is enough. Larger or bespoke projects may need more detail on features, integrations and content.</p>
+<h3>Do I need a brief for a cheap website?</h3>
+<p>Yes. Even a £100 one-page website benefits from a short brief. It means the designer gets your services, contact details and goal right the first time.</p>
+<h3>What if I don’t know what pages I need?</h3>
+<p>List your services and the questions customers ask, and your designer can suggest a page structure. A page per main service is usually best for SEO.</p>
+<h3>Should I send the same brief to several designers?</h3>
+<p>Yes. A consistent brief is the best way to compare quotes fairly. Ask each designer to confirm what is included and what would cost extra.</p>
+<p>Ready to send your brief? <a href="/get-a-quote">Get a quick quote</a> and we will reply with a fixed price within 48 hours.</p>`,
+    sources: [SRC.mobileFirst, SRC.redirects, SRC.wcag, SRC.pecr],
   },
 ];

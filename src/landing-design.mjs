@@ -23,7 +23,7 @@ export const DESIGN_PAGES = [
     intro: [
       'Most small businesses do not need a complicated website. They need a clear, credible one that shows customers what they do, proves they are trustworthy and makes it effortless to get in touch. That is what our <strong>small business website design</strong> service delivers — without agency jargon or agency invoices.',
       'We are a team of website designers for small business owners across the UK: plumbers and electricians, cafés and salons, accountants and consultants, shops and start-ups. Every site is designed by a person, built mobile-first and handed over with the SEO foundations Google needs.',
-      'Not sure what you want yet? Try our free <a href="/affordable-website-design-generator">website design generator</a> to preview a design for your business in under a minute, or read <a href="/blog/does-my-small-business-need-a-website">does my small business need a website?</a>',
+      'Not sure what you want yet? Read <a href="/blog/how-to-write-a-website-design-brief">how to write a website design brief</a>, try our free <a href="/affordable-website-design-generator">website design generator</a> to preview a design for your business in under a minute, or read <a href="/blog/does-my-small-business-need-a-website">does my small business need a website?</a>',
     ],
     servicesTitle: 'What is included in our small business websites',
     services: [
