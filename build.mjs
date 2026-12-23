@@ -11,7 +11,7 @@ import { LANDING, landingPage, locationsPage, exploreHtml } from './src/landing.
 import { POSTS } from './src/blog.mjs';
 import { blogIndexPage, blogPostPage } from './src/blog-page.mjs';
 import { generatorPage, CATEGORIES, GROUPS, TEMPLATES } from './src/generator-page.mjs';
-import { APPS, appPage, appsHubPage, appDevPage } from './src/apps.mjs';
+import { APPS, appPage, appsHubPage, appDevPage, keyFacts } from './src/apps.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SRC = path.join(ROOT, 'src');
@@ -217,6 +217,13 @@ ${footer()}
 }
 
 
+// llms-full.txt — full plain-text facts and FAQs for every app, for AI assistants
+function appsLlmsFull() {
+  const strip = (t) => String(t).replace(/<[^>]+>/g, '').replace(/&amp;/g, '&');
+  return `# ${SITE.name}: Android apps (full detail)\n\n> ${APPS.length} free Android apps built by ${SITE.name} and published on Google Play under the Super Dev Labs developer account. Hub: ${SITE.url}/apps. App development service: ${SITE.url}/app-development. Contact: ${SITE.email}.\n\n` +
+    APPS.map((a) => `## ${a.name}\n\nPage: ${SITE.url}/apps/${a.slug}\nGoogle Play: https://play.google.com/store/apps/details?id=${a.pkg}\n\n${strip(a.answer)}\n\nKey facts:\n${keyFacts(a).map((f) => '- ' + strip(f)).join('\n')}\n\nFeatures:\n${a.features.map(([h, p]) => `- ${h}: ${strip(p)}`).join('\n')}\n\nFAQ:\n${a.faqs.map(([q, x]) => `- Q: ${q}\n  A: ${strip(x)}`).join('\n')}\n`).join('\n');
+}
+
 // llms.txt — a plain summary of the business and its key pages for AI assistants (https://llmstxt.org)
 function llmsTxt(pages) {
   const list = pages.map((x) => x.meta).filter((m) => m.route !== '/404' && !m.noindex);
@@ -259,6 +266,7 @@ ${pick(work)}
 ${pick(blog)}
 
 ## Our Android apps (free on Google Play)
+Full facts and FAQs for every app: ${SITE.url}/llms-full.txt
 ${pick(apps)}
 `;
 }
@@ -328,6 +336,7 @@ ${routes
   await fs.writeFile(path.join(DIST, 'sitemap.xml'), sitemap);
   await fs.writeFile(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\n# AI search and assistant crawlers are welcome\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: Claude-SearchBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: Applebot-Extended\nAllow: /\n\nSitemap: ${SITE.url}/sitemap.xml\n`);
   await fs.writeFile(path.join(DIST, 'llms.txt'), llmsTxt(pages));
+  await fs.writeFile(path.join(DIST, 'llms-full.txt'), appsLlmsFull());
 
   // Inject runtime config for the forms
   for (const f of ['main.js', 'generator.js']) {

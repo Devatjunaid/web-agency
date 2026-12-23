@@ -6,6 +6,12 @@ import { APPS_A } from './apps-data-a.mjs';
 import { APPS_B } from './apps-data-b.mjs';
 import { APPS_C } from './apps-data-c.mjs';
 import { APPS_D } from './apps-data-d.mjs';
+import { EXTRA_A } from './apps-extra-a.mjs';
+import { EXTRA_B } from './apps-extra-b.mjs';
+import { EXTRA_C } from './apps-extra-c.mjs';
+import { EXTRA_D } from './apps-extra-d.mjs';
+
+const EXTRA = { ...EXTRA_A, ...EXTRA_B, ...EXTRA_C, ...EXTRA_D };
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const strip = (s) => String(s).replace(/<[^>]+>/g, '');
@@ -21,7 +27,7 @@ export const APP_GROUPS = [
   ['life', 'Lifestyle apps', 'Plan outfits from your own wardrobe and cook with what is already in the fridge.'],
 ];
 
-export const APPS = [...APPS_A, ...APPS_B, ...APPS_C, ...APPS_D].map((a) => ({ ...a, updatedIso: new Date(a.updated + ' UTC').toISOString().slice(0, 10) }));
+export const APPS = [...APPS_A, ...APPS_B, ...APPS_C, ...APPS_D].map((a) => ({ ...a, ...(EXTRA[a.slug] || {}), faqs: [...a.faqs, ...((EXTRA[a.slug] || {}).faqs || [])], updatedIso: new Date(a.updated + ' UTC').toISOString().slice(0, 10) }));
 
 const playUrl = (a) => `https://play.google.com/store/apps/details?id=${a.pkg}`;
 const icon = (a) => `/assets/apps/${a.slug}/icon.webp`;
@@ -43,8 +49,20 @@ function crumbs(a) {
   return `<ol class="crumbs" data-reveal><li><a href="/">Home</a></li><li><a href="/apps">Apps</a></li><li aria-current="page">${esc(a.short)}</li></ol>`;
 }
 
+export function keyFacts(a) {
+  return [
+    `${a.name} is a free Android app on Google Play${a.iap ? ' (ads, optional in-app purchases)' : ' (supported by ads)'}.`,
+    `Works offline: ${a.offline}.`,
+    `No account or sign-up is needed${a.account === false ? '' : ' for the main features'}.`,
+    `Main features: ${a.features.map(([h]) => h).slice(0, 4).join(', ')}.`,
+    `Best for: ${a.who.slice(0, 3).map((w) => strip(w).replace(/^./, (c) => c.toLowerCase())).join('; ')}.`,
+    `Last updated on Google Play: ${a.updated}. Developer: Super Dev Labs, our in-house app studio.`,
+  ];
+}
+
 export function appPage(a) {
   const media = shots(a);
+  const facts6 = keyFacts(a);
   const group = APP_GROUPS.find((g) => g[0] === a.group);
   const siblings = APPS.filter((x) => x.group === a.group && x.slug !== a.slug).slice(0, 4);
   const facts = [
@@ -62,12 +80,24 @@ export function appPage(a) {
       description: a.description, operatingSystem: 'Android', applicationCategory: a.schemaCat,
       url: `https://thefastdesigns.co.uk/apps/${a.slug}`, installUrl: playUrl(a), downloadUrl: playUrl(a),
       image: icon(a), screenshot: media.slice(0, 3).map((m) => m.src), dateModified: a.updatedIso,
-      offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP' },
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP' }, isAccessibleForFree: true, inLanguage: 'en', sameAs: playUrl(a),
+      keywords: [a.short, ...a.faqs.slice(0, 3).map(([q]) => q.replace(/\?$/, ''))].join(', '),
       featureList: a.features.map(([h]) => h).join(', '),
       author: { '@type': 'Organization', name: 'Super Dev Labs', url: 'https://play.google.com/store/apps/dev?id=7444106872492749287' },
       publisher: { '@id': 'https://thefastdesigns.co.uk/#organization' },
     },
     faqSchema(a.faqs),
+    {
+      '@context': 'https://schema.org', '@type': 'WebPage', '@id': `https://thefastdesigns.co.uk/apps/${a.slug}#webpage`,
+      url: `https://thefastdesigns.co.uk/apps/${a.slug}`, name: a.title, description: a.description, inLanguage: 'en-GB',
+      dateModified: a.updatedIso, isPartOf: { '@type': 'WebSite', name: 'The Fast Designs', url: 'https://thefastdesigns.co.uk/' },
+      author: { '@id': 'https://thefastdesigns.co.uk/#organization' }, about: { '@type': 'MobileApplication', name: a.name },
+      primaryImageOfPage: icon(a), significantLink: playUrl(a),
+    },
+    {
+      '@context': 'https://schema.org', '@type': 'HowTo', name: a.stepsTitle, totalTime: 'PT5M',
+      step: a.steps.map((t, i) => ({ '@type': 'HowToStep', position: i + 1, text: strip(t) })),
+    },
   ];
   const body = `
 <section class="phero app-hero">
@@ -87,7 +117,8 @@ export function appPage(a) {
 </section>
 
 <section class="section--tight" style="padding-bottom:0">
-  <div class="container"><div class="lp-answer" data-reveal><p class="eyebrow">Quick answer</p><p>${a.answer}</p></div></div>
+  <div class="container"><div class="lp-answer" data-reveal><p class="eyebrow">Quick answer</p><p>${a.answer}</p></div>
+  <div class="app-keyfacts" data-reveal><h2 class="eyebrow">Key facts</h2><ul>${facts6.map((f) => `<li>${esc(f)}</li>`).join('')}</ul></div></div>
 </section>
 
 ${media.length ? `<section class="section--tight">
@@ -127,6 +158,28 @@ ${a.sections.map((s) => `<section class="section--tight">
   </div>
 </section>`).join('\n')}
 
+${a.uses ? `<section class="section--tight">
+  <div class="container">
+    <div class="shead"><div><p class="eyebrow" data-reveal>Use cases</p><h2 class="h-lg">When to use ${esc(a.short)}</h2></div></div>
+    <div class="values lp-why app-uses" data-stagger=".06">${a.uses.map(([h, p]) => `<div class="value"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('')}</div>
+  </div>
+</section>` : ''}
+
+${a.cmp ? `<section class="section--tight">
+  <div class="container">
+    <h2 class="h-md" style="margin-bottom:20px">${esc(a.cmp.t)}</h2>
+    <div class="table-wrap app-cmp"><table><thead><tr><th scope="col">&nbsp;</th>${a.cmp.cols.map((c) => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${a.cmp.rows.map(([k, x, y]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(x)}</td><td>${esc(y)}</td></tr>`).join('')}</tbody></table></div>
+    ${a.cmp.note ? `<p class="cs-note">${esc(a.cmp.note)}</p>` : ''}
+  </div>
+</section>` : ''}
+
+${a.tips ? `<section class="section--tight">
+  <div class="container cs-two">
+    <div><p class="eyebrow" data-reveal>Tips</p><h2 class="h-md">Tips for getting the most from ${esc(a.short)}</h2></div>
+    <div data-reveal><ul class="lp-list">${a.tips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>
+  </div>
+</section>` : ''}
+
 <section class="section--tight">
   <div class="container cs-two">
     <div><p class="eyebrow" data-reveal>Who it's for</p><h2 class="h-md">${esc(a.whoTitle)}</h2></div>
@@ -139,6 +192,13 @@ ${a.sections.map((s) => `<section class="section--tight">
     <div><p class="eyebrow" data-reveal>FAQ</p><h2 class="h-lg">${esc(a.short)} FAQs</h2></div>
     ${faqHtml(a.faqs)}
   </div>
+</section>
+
+<section class="section--tight">
+  <div class="container"><div class="app-about" data-reveal>
+    <h2 class="eyebrow">About this page</h2>
+    <p>Written by the team that designed and built ${esc(a.name)} at The Fast Designs, published on Google Play under our Super Dev Labs developer account. Features and facts on this page come from the app itself and its Google Play listing. App last updated: <time datetime="${a.updatedIso}">${esc(a.updated)}</time>. Questions or bug reports: <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>.</p>
+  </div></div>
 </section>
 
 <section class="section--tight">
