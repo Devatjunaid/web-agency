@@ -11,6 +11,7 @@ import { LANDING, landingPage, locationsPage, exploreHtml } from './src/landing.
 import { POSTS } from './src/blog.mjs';
 import { blogIndexPage, blogPostPage } from './src/blog-page.mjs';
 import { generatorPage, CATEGORIES, GROUPS, TEMPLATES } from './src/generator-page.mjs';
+import { APPS, appPage, appsHubPage, appDevPage } from './src/apps.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SRC = path.join(ROOT, 'src');
@@ -81,7 +82,7 @@ function footer() {
       </div>
       <div>
         <h2 class="footer__h">Explore</h2>
-        <ul>${NAV.map((n) => `<li><a href="${n.href}">${n.label}</a></li>`).join('')}<li><a href="/get-a-quote">Get a Quote</a></li></ul>
+        <ul>${NAV.map((n) => `<li><a href="${n.href}">${n.label}</a></li>`).join('')}<li><a href="/apps">Our Apps</a></li><li><a href="/get-a-quote">Get a Quote</a></li></ul>
       </div>
       <div>
         <h2 class="footer__h">Services</h2>
@@ -98,6 +99,7 @@ function footer() {
           <li><a href="/small-business-website-design">Small Business Websites</a></li>
           <li><a href="/seo-services">SEO Services</a></li>
           <li><a href="/local-seo-services">Local SEO Services</a></li>
+          <li><a href="/app-development">App Development</a></li>
         </ul>
       </div>
       <div>
@@ -224,7 +226,8 @@ function llmsTxt(pages) {
   const blog = (m) => m.route.startsWith('/blog');
   const work = (m) => m.route.startsWith('/work') || ['/portfolio', '/case-studies'].includes(m.route);
   const core = (m) => ['/', '/services', '/get-a-quote', '/contact', '/testimonials', '/affordable-website-design-generator'].includes(m.route);
-  const svc = (m) => !seo(m) && !city(m) && !blog(m) && !work(m) && !core(m);
+  const apps = (m) => m.route === '/apps' || m.route.startsWith('/apps/');
+  const svc = (m) => !seo(m) && !city(m) && !blog(m) && !work(m) && !core(m) && !apps(m);
   return `# ${SITE.name}
 
 > ${SITE.name} is a UK web design agency that designs and builds fast, mobile-friendly, SEO-ready websites, online shops and web apps for small businesses. Website design packages are fixed-price: Starter from £100 (one page), Standard from £250 (up to five pages) and Premium from £500 (up to ten pages). It also offers SEO services, local SEO and SEO audits. It works remotely with businesses across the UK. Contact: ${SITE.email}.
@@ -235,6 +238,7 @@ Key facts:
 - Every website includes mobile-first design, on-page SEO basics, schema markup and a sitemap. Clients own their domain, content and website.
 - A free website design generator lets visitors preview a website for 50 business types before ordering.
 - Portfolio items are design concepts for fictional businesses, labelled as such.
+- It also offers Android app development. Its own team has published ${APPS.length} free Android apps on Google Play under the Super Dev Labs developer account; none needs an account and most work offline.
 
 ## Main pages
 ${pick(core)}
@@ -253,6 +257,9 @@ ${pick(work)}
 
 ## Guides
 ${pick(blog)}
+
+## Our Android apps (free on Google Play)
+${pick(apps)}
 `;
 }
 
@@ -282,6 +289,8 @@ async function build() {
   pages.push(generatorPage(SITE));
   pages.push(blogIndexPage());
   POSTS.forEach((p) => pages.push(blogPostPage(p)));
+  pages.push(appsHubPage(), appDevPage());
+  APPS.forEach((a) => pages.push(appPage(a)));
   for (const { meta } of pages) {
     if (meta.title.length > 65) console.warn(`⚠ Long title (${meta.title.length}) ${meta.route}`);
     if (meta.description.length > 165 || meta.description.length < 110) console.warn(`⚠ Description length ${meta.description.length} ${meta.route}`);
